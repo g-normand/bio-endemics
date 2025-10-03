@@ -5,6 +5,10 @@ const sp = await csvtojson.csv().fromFile("data/species_list.csv")
 
 
 const sp_region = sp.map(s => {
+    if (s.region == null ){
+        console.error('Error for ' + s.common_name);
+        return;
+    }
     return {
         common_name: s.common_name,
         species_code: s.species_code,

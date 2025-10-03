@@ -22,6 +22,8 @@ To add regions:
 ```
 Add region in regions.json
 
-Add species in species_list.csv
+Change scientific_names.txt
+python3 get_ebird_name.py
+Then, add species in data/species_list.csv 
 npm run processSpecies
 ```

@@ -47,6 +47,16 @@
         "name": "Galápagos Islands",
         "url":"https://web.archive.org/web/20210505062941/http://datazone.birdlife.org/eba/factsheet/43",
         "countries": "Ecuador"
+    },
+    {
+        "name": "Peru endemics",
+        "url": "https://perubirds.org/aves_endemicas_del_peru.shtml",
+        "countries": "Peru"
+    },
+    {
+        "name": "Colombia endemics",
+        "url": "https://birdsofcolombia.com/pages/endemic-birds",
+        "countries": "Colombia"
     }
-
+    
 ]
