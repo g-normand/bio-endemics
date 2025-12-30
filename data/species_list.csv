@@ -1,11 +1,13 @@
 common_name,scientific_name,species_code,region
-El Oro Parakeet,Pyrrhura orcesi,elopar1,Ecuador mainland endemics
 Black-breasted Puffleg,Eriocnemis nigrivestis,blbpuf3,Ecuador mainland endemics
+Blue-throated Hillstar,Oreotrochilus cyanolaemus,buthil1,Ecuador mainland endemics
 Violet-throated Metaltail,Metallura baroni,vitmet1,Ecuador mainland endemics
 Esmeraldas Woodstar,Chaetocercus berlepschi,esmwoo2,Ecuador mainland endemics
+Lilacine Amazon,Amazona lilacina,relpar9,Ecuador mainland endemics
+El Oro Parakeet,Pyrrhura orcesi,elopar1,Ecuador mainland endemics
 Ecuadorian Tapaculo,Scytalopus robbinsi,ecutap1,Ecuador mainland endemics
 Pale-headed Brushfinch,Atlapetes pallidiceps,phbfin1,Ecuador mainland endemics
-Blue-throated Hillstar,Oreotrochilus cyanolaemus,buthil1,Ecuador mainland endemics
+Green-bearded Helmetcrest,Oxypogon guerinii,gnbhel1,Central Andean páramo
 Violet-throated Metaltail,Metallura baroni,vitmet1,Central Andean páramo
 Neblina Metaltail,Metallura odomae,nebmet1,Central Andean páramo
 Black-breasted Puffleg,Eriocnemis nigrivestis,blbpuf3,Central Andean páramo
@@ -16,7 +18,6 @@ Mouse-colored Thistletail,Asthenes griseomurina,mocthi1,Central Andean páramo
 Chestnut-bellied Cotinga,Doliornis remseni,chbcot1,Central Andean páramo
 Masked Mountain Tanager,Tephrophilus wetmorei,mamtan1,Central Andean páramo
 Black-backed Bush Tanager,Urothraupis stolzmanni,bbbtan1,Central Andean páramo
-Green-bearded Helmetcrest,Oxypogon guerinii,gnbhel1,Central Andean páramo
 Bearded Guan,Penelope barbata,beagua1,Southern Central Andes
 Purple-throated Sunangel,Heliangelus viola,putsun1,Southern Central Andes
 Rainbow Starfrontlet,Coeligena iris,raista1,Southern Central Andes
@@ -27,32 +28,38 @@ Orange-banded Flycatcher,Nephelomyias lintoni,orbfly1,Southern Central Andes
 White-rimmed Brushfinch,Atlapetes leucopis,wrbfin1,Southern Central Andes
 Galapagos Dove,Zenaida galapagoensis,galdov1,Galápagos Islands
 Galapagos Rail,Laterallus spilonota,galrai1,Galápagos Islands
+Lava Gull,Leucophaeus fuliginosus,lavgul1,Galápagos Islands
+Flightless Cormorant,Nannopterum harrisi,flicor1,Galápagos Islands
+Lava Heron,Butorides sundevalli,strher3,Galápagos Islands
 Galapagos Hawk,Buteo galapagoensis,galhaw1,Galápagos Islands
 Galapagos Flycatcher,Myiarchus magnirostris,galfly1,Galápagos Islands
-Floreana Mockingbird,Mimus trifasciatus,chamoc1,Galápagos Islands
+Brujo Flycatcher,Pyrocephalus nanus,brufly1,Galápagos Islands
+Galapagos Martin,Progne modesta,galmar1,Galápagos Islands
 Galapagos Mockingbird,Mimus parvulus,galmoc1,Galápagos Islands
+Floreana Mockingbird,Mimus trifasciatus,chamoc1,Galápagos Islands
 Española Mockingbird,Mimus macdonaldi,hoomoc1,Galápagos Islands
 San Cristobal Mockingbird,Mimus melanotis,chamoc2,Galápagos Islands
 Green Warbler-Finch,Certhidea olivacea,warfin1,Galápagos Islands
+Gray Warbler-Finch,Certhidea fusca,grywaf1,Galápagos Islands
 Vegetarian Finch,Platyspiza crassirostris,vegfin2,Galápagos Islands
+Woodpecker Finch,Camarhynchus pallidus,woofin1,Galápagos Islands
 Large Tree-Finch,Camarhynchus psittacula,latfin1,Galápagos Islands
 Medium Tree-Finch,Camarhynchus pauper,metfin1,Galápagos Islands
 Small Tree-Finch,Camarhynchus parvulus,smtfin1,Galápagos Islands
 Mangrove Finch,Camarhynchus heliobates,manfin1,Galápagos Islands
-Woodpecker Finch,Camarhynchus pallidus,woofin1,Galápagos Islands
 Small Ground-Finch,Geospiza fuliginosa,smgfin1,Galápagos Islands
-Medium Ground-Finch,Geospiza fortis,megfin1,Galápagos Islands
 Large Ground-Finch,Geospiza magnirostris,lagfin1,Galápagos Islands
-Common Cactus-Finch,Geospiza scandens,cocfin3,Galápagos Islands
-Sharp-beaked Ground-Finch,Geospiza difficilis,shbgrf3,Galápagos Islands
-Española Ground-Finch,Geospiza conirostris,larcaf2,Galápagos Islands
-Galapagos Penguin,Spheniscus mendiculus,galpen1,Galápagos Islands
-Lava Gull,Leucophaeus fuliginosus,lavgul1,Galápagos Islands
-Galapagos Petrel,Pterodroma phaeopygia,galpet,Galápagos Islands
-Brujo Flycatcher,Pyrocephalus nanus,brufly1,Galápagos Islands
-Genovesa Ground-Finch,Geospiza acutirostris,shbgrf2,Galápagos Islands
-Genovesa Cactus-Finch,Geospiza propinqua,gencaf1,Galápagos Islands
 Vampire Ground-Finch,Geospiza septentrionalis,shbgrf1,Galápagos Islands
+Genovesa Ground-Finch,Geospiza acutirostris,shbgrf2,Galápagos Islands
+Sharp-beaked Ground-Finch,Geospiza difficilis,shbgrf3,Galápagos Islands
+Common Cactus-Finch,Geospiza scandens,cocfin3,Galápagos Islands
+Medium Ground-Finch,Geospiza fortis,megfin1,Galápagos Islands
+Española Ground-Finch,Geospiza conirostris,larcaf2,Galápagos Islands
+Genovesa Cactus-Finch,Geospiza propinqua,gencaf1,Galápagos Islands
+Galapagos Penguin,Spheniscus mendiculus,galpen1,Galápagos Islands
+Waved Albatross,Phoebastria irrorata,wavalb,Galápagos Islands
+Galapagos Shearwater,Puffinus subalaris,audshe3,Galápagos Islands
+Galapagos Petrel,Pterodroma phaeopygia,galpet,Galápagos Islands
 Olive-spotted Hummingbird,Talaphorus chlorocercus,olshum1,Upper Amazon-Napo lowlands
 Brown Nunlet,Nonnula brunnea,bronun1,Upper Amazon-Napo lowlands
 Cocha Antshrike,Thamnophilus praecox,cocant1,Upper Amazon-Napo lowlands
@@ -418,3 +425,56 @@ Baudo Oropendola,Psarocolius cassini,bauoro2,Colombia endemics
 Mountain Grackle,Macroagelaius subalaris,mougra1,Colombia endemics
 Red-bellied Grackle,Hypopyrrhus pyrohypogaster,rebgra1,Colombia endemics
 Velvet-fronted Euphonia,Euphonia concinna,vefeup1,Colombia endemics
+Pale-browed Tinamou,Crypturellus transfasciatus,pabtin1,Ecuador semi-endemics
+Rufous-headed Chachalaca,Ortalis erythroptera,ruhcha1,Ecuador semi-endemics
+Dark-backed Wood-Quail,Odontophorus melanonotus,dbwqua1,Ecuador semi-endemics
+Ecuadorian Ground Dove,Columbina buckleyi,ecgdov1,Ecuador semi-endemics
+Ochre-bellied Dove,Leptotila ochraceiventris,ocbdov1,Ecuador semi-endemics
+Scrub Nightjar,Nyctidromus anthonyi,scrnig1,Ecuador semi-endemics
+Hoary Puffleg,Haplophaedia lugens,hoapuf1,Ecuador semi-endemics
+Green-backed Hillstar,Urochroa leucura,whthil3,Ecuador semi-endemics
+Ecuadorian Piedtail,Phlogophilus hemileucurus,ecupie1,Ecuador semi-endemics
+Gorgeted Sunangel,Heliangelus strophianus,gorsun1,Ecuador semi-endemics
+Ecuadorian Hillstar,Oreotrochilus chimborazo,ecuhil1,Ecuador semi-endemics
+Napo Sabrewing,Campylopterus villaviscensio,napsab1,Ecuador semi-endemics
+Gray-backed Hawk,Pseudastur occidentalis,gybhaw2,Ecuador semi-endemics
+Ecuadorian Trogon,Trogon mesurus,bkttro2,Ecuador semi-endemics
+Coppery-chested Jacamar,Galbula pastazae,cocjac2,Ecuador semi-endemics
+Plate-billed Mountain-Toucan,Andigena laminirostris,pbmtou1,Ecuador semi-endemics
+Orange-fronted Barbet,Capito squamatus,orfbar1,Ecuador semi-endemics
+Ecuadorian Piculet,Picumnus sclateri,ecupic1,Ecuador semi-endemics
+Guayaquil Woodpecker,Campephilus gayaquilensis,guawoo2,Ecuador semi-endemics
+Gray-cheeked Parakeet,Brotogeris pyrrhoptera,gycpar1,Ecuador semi-endemics
+Red-faced Parrot,Hapalopsittaca pyrrhops,refpar2,Ecuador semi-endemics
+White-necked Parakeet,Pyrrhura albipectus,whnpar1,Ecuador semi-endemics
+Red-masked Parakeet,Psittacara erythrogenys,rempar,Ecuador semi-endemics
+Black-chested Fruiteater,Pipreola lubomirskii,blcfru1,Ecuador semi-endemics
+Cryptic Becard,Pachyramphus salvini,bawbec6,Ecuador semi-endemics
+Ecuadorian Tyrannulet,Phylloscartes gualaquizae,ecutyr1,Ecuador semi-endemics
+Cinnamon-breasted Tody-Tyrant,Hemitriccus cinnamomeipectus,cbttyr1,Ecuador semi-endemics
+Orange-banded Flycatcher,Nephelomyias lintoni,orbfly1,Ecuador semi-endemics
+Choco Tyrannulet,Zimmerius albigularis,chotyr1,Ecuador semi-endemics
+Coopmans's Elaenia,Elaenia brachyptera,cooela1,Ecuador semi-endemics
+Sooty-crowned Flycatcher,Myiarchus phaeocephalus,socfly2,Ecuador semi-endemics
+Ochraceous Attila,Attila torridus,ochatt1,Ecuador semi-endemics
+Gray-breasted Flycatcher,Lathrotriccus griseipectus,gybfly1,Ecuador semi-endemics
+Cocha Antshrike,Thamnophilus praecox,cocant1,Ecuador semi-endemics
+Peruvian Antpitta,Grallaricula peruviana,perant1,Ecuador semi-endemics
+Giant Antpitta,Grallaria gigantea,giaant1,Ecuador semi-endemics
+Watkins's Antpitta,Grallaria watkinsi,watant1,Ecuador semi-endemics
+Jocotoco Antpitta,Grallaria ridgelyi,jocant1,Ecuador semi-endemics
+Loja Tapaculo,Scytalopus androstictus,partap4,Ecuador semi-endemics
+Chusquea Tapaculo,Scytalopus parkeri,chutap2,Ecuador semi-endemics
+Stout-billed Cinclodes,Cinclodes excelsior,stbcin1,Ecuador semi-endemics
+Mouse-colored Thistletail,Asthenes griseomurina,mocthi1,Ecuador semi-endemics
+Equatorial Graytail,Xenerpestes singularis,equgra1,Ecuador semi-endemics
+Blackish-headed Spinetail,Synallaxis tithys,blhspi1,Ecuador semi-endemics
+Turquoise Jay,Cyanolyca turcosa,turjay1,Ecuador semi-endemics
+Plumbeous-backed Thrush,Turdus reevei,plbthr2,Ecuador semi-endemics
+Ecuadorian Thrush,Turdus maculirostris,ecuthr1,Ecuador semi-endemics
+Saffron Siskin,Spinus siemiradzkii,safsis1,Ecuador semi-endemics
+White-rimmed Brushfinch,Atlapetes leucopis,wrbfin1,Ecuador semi-endemics
+Gray-and-gold Warbler,Myiothlypis fraseri,gagwar2,Ecuador semi-endemics
+Ecuadorian Seedeater,Amaurospiza aequatorialis,blusee4,Ecuador semi-endemics
+Scarlet-breasted Dacnis,Dacnis berlepschi,scbdac1,Ecuador semi-endemics
+Crimson-breasted Finch,Rhodospingus cruentus,crbfin1,Ecuador semi-endemics

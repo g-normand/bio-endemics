@@ -1,6 +1,7 @@
 [
     {
         "name": "Ecuador mainland endemics",
+        "url":"https://ceroecuador.wordpress.com/endemismo/",
         "countries": "Ecuador"
     },
     {
@@ -45,7 +46,7 @@
     },    
     {
         "name": "Galápagos Islands",
-        "url":"https://web.archive.org/web/20210505062941/http://datazone.birdlife.org/eba/factsheet/43",
+        "url":"https://ceroecuador.wordpress.com/endemismo/",
         "countries": "Ecuador"
     },
     {
@@ -57,6 +58,10 @@
         "name": "Colombia endemics",
         "url": "https://birdsofcolombia.com/pages/endemic-birds",
         "countries": "Colombia"
-    }
-    
+    },
+    {
+        "name": "Ecuador semi-endemics",
+        "url":"https://ceroecuador.wordpress.com/endemismo/",
+        "countries": "Ecuador"
+    }    
 ]
