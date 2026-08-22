@@ -11,9 +11,6 @@ git clone git@github.com:g-normand/bio-endemics.git
 cd bio-endemics
 npm install
 
-FOR DEV:
-npm run dev
-
 FOR PROD:
 make deploy
 ```
@@ -26,4 +23,5 @@ Change scientific_names.txt
 python3 get_ebird_name.py
 Then, add species in data/species_list.csv 
 npm run processSpecies
+make dev
 ```

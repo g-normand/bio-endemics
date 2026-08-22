@@ -225,7 +225,6 @@ White-winged Guan,Penelope albipennis,whwgua1,Peru endemics
 Sira Curassow,Pauxi koepckeae,horcur2,Peru endemics
 Junin Grebe,Podiceps taczanowskii,jungre1,Peru endemics
 Peruvian Pigeon,Patagioenas oenops,perpig2,Peru endemics
-Long-whiskered Owlet,Xenoglaux loweryi,lowowl1,Peru endemics
 Koepcke's Hermit,Phaethornis koepckeae,koeher1,Peru endemics
 Peruvian Piedtail,Phlogophilus harterti,perpie1,Peru endemics
 Bronze-tailed Comet,Polyonymus caroli,brtcom1,Peru endemics
@@ -241,6 +240,7 @@ Purple-backed Sunbeam,Aglaeactis aliciae,pubsun1,Peru endemics
 Rufous-webbed Brilliant,Heliodoxa branickii,ruwbri1,Peru endemics
 Spot-throated Hummingbird,Thaumasius taczanowskii,spthum2,Peru endemics
 Green-and-white Hummingbird,Elliotomyia viridicauda,gawhum1,Peru endemics
+Long-whiskered Owlet,Xenoglaux loweryi,lowowl1,Peru endemics
 Scarlet-banded Barbet,Capito wallacei,scbbar2,Peru endemics
 Yellow-browed Toucanet,Aulacorhynchus huallagae,yebtou1,Peru endemics
 Speckle-chested Piculet,Picumnus steindachneri,spcpic1,Peru endemics
@@ -255,9 +255,9 @@ Pale-billed Antpitta,Grallaria carrikeri,pabant1,Peru endemics
 Rusty-tinged Antpitta,Grallaria przewalskii,rutant5,Peru endemics
 Bay Antpitta,Grallaria capitalis,bayant1,Peru endemics
 Red-and-white Antpitta,Grallaria erythroleuca,rawant1,Peru endemics
-Cajamarca Antpitta,Grallaria cajamarcae,rufant8, Peru endemics
 Chestnut Antpitta,Grallaria blakei,cheant2,Peru endemics
 Urubamba Antpitta,Grallaria occabambae,rufant10,Peru endemics
+Cajamarca Antpitta,Grallaria cajamarcae,rufant8, Peru endemics
 Chachapoyas Antpitta,Grallaria gravesi,chaant5,Peru endemics
 Panao Antpitta,Grallaria oneilli,panant1,Peru endemics
 Junin Antpitta,Grallaria obscura,rufant9,Peru endemics
@@ -292,52 +292,55 @@ Rusty-fronted Canastero,Asthenes ottonis,rufcan1,Peru endemics
 Eye-ringed Thistletail,Asthenes palpebralis,eyrthi1,Peru endemics
 Russet-mantled Softtail,Cranioleuca berlepschi,rumsof1,Peru endemics
 Marcapata Spinetail,Cranioleuca marcapatae,marspi2,Peru endemics
+Vilcabamba Spinetail,Cranioleuca weskei,marspi1,Peru endemics
 Creamy-crested Spinetail,Cranioleuca albicapilla,crcspi1,Peru endemics
 Cactus Canastero,Pseudasthenes cactorum,caccan1,Peru endemics
 Great Spinetail,Synallaxis hypochondriaca,grespi2,Peru endemics
+Chinchipe Spinetail,Synallaxis chinchipensis,necspi3,Peru endemics
 Russet-bellied Spinetail,Synallaxis zimmeri,rubspi3,Peru endemics
 Apurimac Spinetail,Synallaxis courseni,apuspi1,Peru endemics
-Unstreaked Tit-Tyrant,Uromyias agraphia,unstit1,Peru endemics
-Mishana Tyrannulet,Zimmerius villarejoi,mistyr1,Peru endemics
-Inca Flycatcher,Leptopogon taczanowskii,incfly1,Peru endemics
-Johnson's Tody-Flycatcher,Poecilotriccus luluae,johtot1,Peru endemics
-Black-backed Tody-Flycatcher,Poecilotriccus pulchellus,bkbtof1,Peru endemics
-Piura Chat-Tyrant,Ochthoeca piurae,pictyr1,Peru endemics
-Rufous Flycatcher,Myiarchus semirufus,ruffly1,Peru endemics
+Cerulean-capped Manakin,Lepidothrix coeruleocapilla,cecman1,Peru endemics
+Painted Manakin,Machaeropterus eckelberryi,paiman1,Peru endemics
 Masked Fruiteater,Pipreola pulchra,masfru1,Peru endemics
 White-cheeked Cotinga,Zaratornis stresemanni,whccot1,Peru endemics
 Peruvian Plantcutter,Phytotoma raimondii,perpla1,Peru endemics
 Bay-vented Cotinga,Doliornis sclateri,bavcot1,Peru endemics
-Cerulean-capped Manakin,Lepidothrix coeruleocapilla,cecman1,Peru endemics
-Painted Manakin,Machaeropterus eckelberryi,paiman1,Peru endemics
+Inca Flycatcher,Leptopogon taczanowskii,incfly1,Peru endemics
+Johnson's Tody-Flycatcher,Poecilotriccus luluae,johtot1,Peru endemics
+Black-backed Tody-Flycatcher,Poecilotriccus pulchellus,bkbtof1,Peru endemics
+Mishana Tyrannulet,Zimmerius villarejoi,mistyr1,Peru endemics
+Unstreaked Tit-Tyrant,Uromyias agraphia,unstit1,Peru endemics
+Rufous Flycatcher,Myiarchus semirufus,ruffly1,Peru endemics
+Piura Chat-Tyrant,Ochthoeca piurae,pictyr1,Peru endemics
 Inca Wren,Pheugopedius eisenmanni,incwre1,Peru endemics
 Peruvian Wren,Cinnycerthia peruana,perwre1,Peru endemics
 Iquitos Gnatcatcher,Polioptila clementsi,iqugna1,Peru endemics
-Parodi's Hemispingus,Kleinothraupis parodii,parhem1,Peru endemics
-Rufous-browed Hemispingus,Poospiza rufosuperciliaris,rubhem1,Peru endemics
-Brown-flanked Tanager,Thlypopsis pectoralis,brftan1,Peru endemics
-Pardusco,Nephelornis oneilli,pardus2,Peru endemics
+Rufous-eared Brushfinch,Atlapetes rufigenis,rebfin1,Peru endemics
+Rusty-bellied Brushfinch,Atlapetes nationi,rbbfin1,Peru endemics
+Apurimac Brushfinch,Atlapetes forbesi,apubrf1,Peru endemics
+Black-spectacled Brushfinch,Atlapetes melanopsis,bksbrf1,Peru endemics
+Vilcabamba Brushfinch,Atlapetes terborghi,vilbrf1,Peru endemics
+Cuzco Brushfinch,Atlapetes canigenis,cuzbrf1,Peru endemics
+Selva Cacique,Cacicus koepckeae,selcac1,Peru endemics
 Black-bellied Tanager,Ramphocelus melanogaster,bkbtan1,Peru endemics
-Golden-backed Mountain Tanager,Cnemathraupis aureodorsalis,gbmtan1,Peru endemics
-Yellow-scarfed Tanager,Iridosornis reinhardti,yestan1,Peru endemics
-Sira Tanager,Stilpnia phillipsi,sirtan1,Peru endemics
 Cinereous Finch,Piezorina cinerea,cinfin1,Peru endemics
+Black-billed Cnemoscopus, Cnemoscopus chrysogaster,gyhbut3,Peru endemics
+Rufous-browed Hemispingus,Poospiza rufosuperciliaris,rubhem1,Peru endemics
+Rufous-breasted Warbling Finch,Poospiza rubecula,rbwfin1,Peru endemics
+Chestnut-breasted Mountain Finch,Poospizopsis caesar,cbmfin1,Peru endemics
+Parodi's Hemispingus,Kleinothraupis parodii,parhem1,Peru endemics
+Brown-flanked Tanager,Thlypopsis pectoralis,brftan1,Peru endemics
+Plain-tailed Warbling Finch,Microspingus alticola,ptwfin1,Peru endemics
+Pardusco,Nephelornis oneilli,pardus2,Peru endemics
 Great Inca-Finch,Incaspiza pulchra,grifin1,Peru endemics
 Rufous-backed Inca-Finch,Incaspiza personata,rbifin1,Peru endemics
 Gray-winged Inca-Finch,Incaspiza ortizi,gywinf1,Peru endemics
 Buff-bridled Inca-Finch,Incaspiza laeta,bbifin1,Peru endemics
 Little Inca-Finch,Incaspiza watkinsi,liifin1,Peru endemics
-Plain-tailed Warbling Finch,Microspingus alticola,ptwfin1,Peru endemics
-Rufous-breasted Warbling Finch,Poospiza rubecula,rbwfin1,Peru endemics
-Chestnut-breasted Mountain Finch,Poospizopsis caesar,cbmfin1,Peru endemics
-Raimondi's Yellow-Finch,Sicalis raimondii,rayfin1,Peru endemics
-Rufous-eared Brushfinch,Atlapetes rufigenis,rebfin1,Peru endemics
-Apurimac Brushfinch,Atlapetes forbesi,apubrf1,Peru endemics
-Black-spectacled Brushfinch,Atlapetes melanopsis,bksbrf1,Peru endemics
-Rusty-bellied Brushfinch,Atlapetes nationi,rbbfin1,Peru endemics
-Cuzco Brushfinch,Atlapetes canigenis,cuzbrf1,Peru endemics
-Vilcabamba Brushfinch,Atlapetes terborghi,vilbrf1,Peru endemics
-Selva Cacique,Cacicus koepckeae,selcac1,Peru endemics
+Yellow-scarfed Tanager,Iridosornis reinhardti,yestan1,Peru endemics
+Streak-crowned Mountain Tanager,Dubusia stictocephala,bubmot1,Peru endemics
+Golden-backed Mountain Tanager,Cnemathraupis aureodorsalis,gbmtan1,Peru endemics
+Sira Tanager,Stilpnia phillipsi,sirtan1,Peru endemics
 Cauca Guan,Penelope perspicax,caugua1,Colombia endemics
 Chestnut-winged Chachalaca,Ortalis garrula,chwcha1,Colombia endemics
 Colombian Chachalaca,Ortalis columbiana,colcha1,Colombia endemics
