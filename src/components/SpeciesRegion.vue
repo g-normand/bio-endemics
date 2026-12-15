@@ -1,18 +1,63 @@
 <template>
 <b-container fluid class="h-100 bg-light overflow-auto" id="specieslist">
   <b-row class="h-100">
-    <b-col class="h-100 col-xs-12 md-6 col-lg-6 d-flex flex-column py-2">
+    <b-col class="h-100 d-flex flex-column py-2">
        <b-card v-if="region.name">
          <b-card-body>
            <h3>Your checklist for {{ region.name }} ({{nb_species_seen}} / {{ region_list.length }})</h3>
            <b v-if="region.url">More information about the list  : <a :href="region.url" 
                 target="_blank">here</a></b>
-           <b-table id="species_table"
+           <!-- Species grid: 3 per row on phones, 4 per row otherwise -->
+          <div class="species-grid" v-if="showTable == false">
+            <div
+              v-for="sp in region_list"
+              :key="sp.species_code || sp.scientific_name"
+              class="species-tile"
+              :class="{ 'table-active': sp.seen }"
+              role="button"
+              tabindex="0"
+              @click="openDetail(sp)"
+              @keyup.enter="openDetail(sp)"
+            >
+              <div class="species-tile-img">
+                <img
+                  :src="'https://birdalbum.com/img/t/' + lowerName(sp.english_name) + '.webp?v=db557466'"
+                >
+              </div>
+              <div class="species-tile-name">{{ sp.english_name }}</div>
+              <div class="species-tile-sci">{{ sp.scientific_name }}</div>
+            </div>
+          </div>
+
+          <!-- Detail popup for a clicked species -->
+          <b-modal
+            id="species-detail"
+            v-model="showDetail"
+            size="md"
+            centered
+            scrollable
+            hide-footer
+            :title="selected ? selected.english_name : ''"
+          >
+            <div v-if="selected">
+             <p class="mb-1">
+                  <b-link :href="'https://ebird.org/species/' + selected.species_code"  target="_blank">{{ selected.english_name }}</b-link>  <i>{{ selected.scientific_name }}</i>                
+              </p>
+              <a v-if="selected.seen"
+                 :href="'https://ebird.org/lifelist?time=life&spp=' + selected.species_code " 
+                target="_blank"
+              >
+                See my lists
+            </a>
+            </div>
+          </b-modal>
+
+    <b-table id="species_table" v-if="showTable"
              hover             
              responsive
              :fields="[
                { key: 'seen', label: 'Seen', sortable: true },
-               { key: 'common_name', label: 'Common name', sortable: true },
+               { key: 'english_name', label: 'English name', sortable: true },
                { key: 'lifelist', label: 'Life lists'  },
              ]"
              :items="region_list"
@@ -26,7 +71,7 @@
                  <b-icon icon="square" />
                </template>
              </template>
-             <template #cell(common_name)="sp">
+             <template #cell(english_name)="sp">
                <b-link
                  :href="'https://ebird.org/species/' + sp.item.species_code " 
                 target="_blank"
@@ -46,7 +91,9 @@
         </b-card-body>
       </b-card>
       <b-card fluid class="h-100 bg-light" v-if="!region.name">
-        Please select a region
+        Please select a region.<br /><br />
+
+        Illustracions: <a href="https://birdalbum.com/" target="_blank">Bird Album</a>  (<a href="https://github.com/alchaincyf/huashu-bird-sticker" target="_blank">ver github</a>), CC BY 4.0<br />
       </b-card>
     </b-col>
   </b-row>
@@ -64,15 +111,21 @@ export default {
       species_list: species_list,
       region_list: [],
       user_species: [],
+      showDetail: false,
+      showTable: false,
       nb_species_seen: 0,
     }
   },
   props: ['region'],
   methods: {
+    openDetail(sp) {
+      this.selected = sp;
+      this.showDetail = true;
+    },
     species_list_table() {
         this.region_list = this.species_list
           .filter((s) => s.region.includes(this.region.name));
-        this.region_list.map(sp => sp.seen = this.user_species.indexOf(sp.common_name) >= 0);
+        this.region_list.map(sp => sp.seen = this.user_species.indexOf(sp.cornell_name) >= 0);
         this.compute_nb_species_seen();
     },
     compute_nb_species_seen(){
@@ -89,7 +142,12 @@ export default {
       } else {
         return null
       }
-    }
+    },
+    lowerName(name) {
+	    return name.toLowerCase()
+		.replace(/['’]/g, '').replace('ñ', 'n')
+		.replace(/\s+/g, '-');
+     },
   },
   created: function() {
     eventBus.$on("userdata-changed", (data) => {

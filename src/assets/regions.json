@@ -2,66 +2,66 @@
     {
         "name": "Ecuador mainland endemics",
         "url":"https://ceroecuador.wordpress.com/endemismo/",
-        "countries": "Ecuador"
-    },
-    {
-        "name": "Chocó",
-        "url":"https://web.archive.org/web/20250125115651/https://datazone.birdlife.org/eba/factsheet/42",
-        "countries": "Colombia,Ecuador"
-    },
-    {
-        "name": "Central Andean páramo",
-        "url":"https://web.archive.org/web/20240603191801/https://datazone.birdlife.org/eba/factsheet/77",
-        "countries": "Colombia,Ecuador,Peru"
-    },
-    {
-        "name": "Northern Central Andes",
-        "url":"https://web.archive.org/web/20210918202303/http://datazone.birdlife.org/eba/factsheet/44",
-        "countries": "Colombia,Ecuador"
-    },
-    {
-        "name": "Ecuador-Peru East Andes",
-        "url":"https://web.archive.org/web/20210918192457/http://datazone.birdlife.org/eba/factsheet/45",
-        "countries": "Colombia,Ecuador,Peru"
-    },    
-    {
-        "name": "Upper Amazon-Napo lowlands",
-        "url":"https://web.archive.org/web/20210918192457/http://datazone.birdlife.org/eba/factsheet/46",
-        "countries": "Brazil,Colombia,Ecuador,Peru"
-    },
-    {
-        "name": "Tumbesian region",
-        "url":"https://web.archive.org/web/20210918192457/http://datazone.birdlife.org/eba/factsheet/47",
-        "countries": "Ecuador,Peru"
-    },
-    {
-        "name": "Southern Central Andes",
-        "url":"https://web.archive.org/web/20210918192457/http://datazone.birdlife.org/eba/factsheet/48",
-        "countries": "Ecuador,Peru"
-    },
-    {
-        "name": "Andean ridge-top forests",
-        "url":"https://web.archive.org/web/20210918192457/http://datazone.birdlife.org/eba/factsheet/50",
-        "countries": "Ecuador,Peru"
-    },    
-    {
-        "name": "Galápagos Islands",
-        "url":"https://ceroecuador.wordpress.com/endemismo/",
-        "countries": "Ecuador"
+        "countries": ["Ecuador"]
     },
     {
         "name": "Peru endemics",
         "url": "https://neotropicperu.com/endemic-birds-of-peru/",
-        "countries": "Peru"
+        "countries": ["Peru"]
     },
     {
         "name": "Colombia endemics",
         "url": "https://birdsofcolombia.com/pages/endemic-birds",
-        "countries": "Colombia"
+        "countries": ["Colombia"]
+    },
+    {
+        "name": "Chocó",
+        "url":"https://web.archive.org/web/20250125115651/https://datazone.birdlife.org/eba/factsheet/42",
+        "countries": ["Colombia","Ecuador"]
+    },
+    {
+        "name": "Central Andean páramo",
+        "url":"https://web.archive.org/web/20240603191801/https://datazone.birdlife.org/eba/factsheet/77",
+        "countries": ["Colombia","Ecuador", "Peru"]
+    },
+    {
+        "name": "Northern Central Andes",
+        "url":"https://web.archive.org/web/20210918202303/http://datazone.birdlife.org/eba/factsheet/44",
+        "countries": ["Colombia","Ecuador"]
+    },
+    {
+        "name": "Ecuador-Peru East Andes",
+        "url":"https://web.archive.org/web/20210918192457/http://datazone.birdlife.org/eba/factsheet/45",
+        "countries": ["Colombia","Ecuador", "Peru"]
+    },    
+    {
+        "name": "Upper Amazon-Napo lowlands",
+        "url":"https://web.archive.org/web/20210918192457/http://datazone.birdlife.org/eba/factsheet/46",
+        "countries": ["Brazil","Colombia","Ecuador","Peru"]
+    },
+    {
+        "name": "Tumbesian region",
+        "url":"https://web.archive.org/web/20210918192457/http://datazone.birdlife.org/eba/factsheet/47",
+        "countries": ["Ecuador", "Peru"]
+    },
+    {
+        "name": "Southern Central Andes",
+        "url":"https://web.archive.org/web/20210918192457/http://datazone.birdlife.org/eba/factsheet/48",
+        "countries": ["Ecuador", "Peru"]
+    },
+    {
+        "name": "Andean ridge-top forests",
+        "url":"https://web.archive.org/web/20210918192457/http://datazone.birdlife.org/eba/factsheet/50",
+        "countries": ["Ecuador", "Peru"]
+    },    
+    {
+        "name": "Galápagos Islands",
+        "url":"https://ceroecuador.wordpress.com/endemismo/",
+        "countries": ["Ecuador"]
     },
     {
         "name": "Ecuador semi-endemics",
         "url":"https://ceroecuador.wordpress.com/endemismo/",
-        "countries": "Ecuador"
+        "countries": ["Ecuador"]
     }    
 ]

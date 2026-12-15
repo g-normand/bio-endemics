@@ -1,7 +1,6 @@
 <script setup>
 import SpeciesRegion from './components/SpeciesRegion.vue'
 import UploadFile from './components/UploadFile.vue'
-import FooterInfo from './components/FooterInfo.vue'
 import regions from "./assets/regions.json";
 import logo_guiguide from "./assets/logo_guiguide.png";
 import logo_zoziologie from "./assets/logo_zoziologie.svg";
@@ -9,41 +8,50 @@ import logo_zoziologie from "./assets/logo_zoziologie.svg";
 
 <template>
   <UploadFile />
-  <div>
 
-    <b-button squared v-b-toggle.sidebar-regions class="regions-button" v-show="show_regions_button">See regions</b-button>
-      <b-sidebar title="Regions" shadow id="sidebar-regions" class="mt-2">
-          <b-overlay rounded="sm">
-            <div class="py-2" id="region-group">
-            <b-button
-              squared
-              v-for="(r, i) in regions"
-              :key="r.region"
-              class="regions-button"
-              @click="changeRegion(r)">
-              <b-icon icon="binoculars" />
-              {{ r.name }}
-            </b-button>
-          </div>
-        </b-overlay>
-        <template #footer>
-          <div class="d-flex bg-dark text-light align-items-center px-3 py-2 w-100 justify-content-between">
-            Made with <b-icon icon="heart" /> by
-            <a href="https://guiguide.alwaysdata.net/" target="_blank" title="guiguide.alwaysdata.net"
-              ><b-img :src="logo_guiguide" class="zozio"></b-img>
-            Guillaume Normand</a>
-          </div>
-          <div class="d-flex bg-dark text-light align-items-center px-3 py-2 w-100 justify-content-between">
-            Inspired by 
-            <a href="https://zoziologie.raphaelnussbaumer.com/see-your-observations/" target="_blank" title="zoziologie.com"
-              ><b-img :src="logo_zoziologie" class="zozio"></b-img></a>
-          </div>
-        </template>
-      </b-sidebar>
-  </div>
+  <!-- 1. Countries -->
+  <nav class="top-bar country-bar" aria-label="Países">
+    <b-button
+      squared
+      size="sm"
+      v-for="c in countries"
+      :key="c.name"
+      :variant="c.name === current_country ? 'dark' : 'outline-dark'"
+      @click="changeCountry(c.name)">
+      {{ c.flag }} {{ c.name }}
+    </b-button>
+  </nav>
+
+  <!-- 2. Regions of the selected country -->
+  <nav class="top-bar region-bar" aria-label="Regiones">
+    <b-button
+      squared
+      size="sm"
+      v-for="r in regions_of_country"
+      :key="r.region"
+      class="regions-button"
+      :class="{ 'current-regions-button': r.region === current_region.region }"
+      @click="changeRegion(r)">
+      <b-icon icon="binoculars" />
+      {{ r.name }}
+    </b-button>
+    <span v-if="!regions_of_country.length" class="text-muted small py-1">
+      No hay regiones para {{ current_country }} todavía.
+    </span>
+  </nav>
 
   <SpeciesRegion :region=current_region />
-  <FooterInfo />
+
+  <footer class="app-footer">
+    <div class="bg-dark text-light align-items-center px-3 py-2 w-100 justify-content-between">
+      Made with <b-icon icon="heart" /> by
+      <a href="https://guiguide.alwaysdata.net/" target="_blank" title="guiguide.alwaysdata.net"
+        ><b-img :src="logo_guiguide" class="zozio"></b-img>
+      Guillaume Normand</a>. Inspired by 
+      <a href="https://zoziologie.raphaelnussbaumer.com/see-your-observations/" target="_blank" title="zoziologie.com"
+        ><b-img :src="logo_zoziologie" class="zozio"></b-img></a> and <a href="https://everybird.app/">Everybird</a>
+    </div>
+  </footer>
 </template>
 
 <script>
@@ -54,27 +62,33 @@ export default {
       logo_guiguide: logo_guiguide,
       regions: regions,
       current_region: "Ecuador endemics",
-      show_regions_button: false,
+      current_country: "Ecuador",
+      countries: [
+        { name: "Ecuador",   flag: "🇪🇨" },
+        { name: "Colombia",  flag: "🇨🇴" },
+        { name: "Peru",      flag: "🇵🇪" },
+        { name: "Chile",     flag: "🇨🇱" },
+        { name: "Argentina", flag: "🇦🇷" },
+      ],
     }
+  },
+  computed: {
+    // A region can belong to several countries, so it can show up under each of them
+    regions_of_country() {
+      return this.regions.filter(r => this.countriesOf(r).includes(this.current_country));
+    },
   },
   methods: {
-    changeRegion(r) {
+    countriesOf(r) {
+      // accepts "countries": ["Ecuador", "Peru"]  or  "country": "Ecuador"
+      return r.countries || (r.country ? [r.country] : []);
+    },
+    changeCountry(name) {
+      this.current_country = name;
+    },
+    changeRegion(r) {
       this.current_region = r;
-      if (window.innerWidth < 760){
-        this.$root.$emit('bv::toggle::collapse', 'sidebar-regions');
-        this.show_regions_button = true;
-      }
-    }
-  },
-  mounted: function () {   
-    if (window.innerWidth > 760){
-      this.$root.$emit('bv::toggle::collapse', 'sidebar-regions')
-    }
-    else{
-      this.show_regions_button = true;
-    }
+    },
   },
 }
-
-
 </script>
