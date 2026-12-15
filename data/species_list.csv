@@ -1,483 +1,489 @@
-common_name,scientific_name,species_code,region
-Black-breasted Puffleg,Eriocnemis nigrivestis,blbpuf3,Ecuador mainland endemics
-Blue-throated Hillstar,Oreotrochilus cyanolaemus,buthil1,Ecuador mainland endemics
-Violet-throated Metaltail,Metallura baroni,vitmet1,Ecuador mainland endemics
-Esmeraldas Woodstar,Chaetocercus berlepschi,esmwoo2,Ecuador mainland endemics
-Lilacine Amazon,Amazona lilacina,relpar9,Ecuador mainland endemics
-El Oro Parakeet,Pyrrhura orcesi,elopar1,Ecuador mainland endemics
-Ecuadorian Tapaculo,Scytalopus robbinsi,ecutap1,Ecuador mainland endemics
-Pale-headed Brushfinch,Atlapetes pallidiceps,phbfin1,Ecuador mainland endemics
-Green-bearded Helmetcrest,Oxypogon guerinii,gnbhel1,Central Andean páramo
-Violet-throated Metaltail,Metallura baroni,vitmet1,Central Andean páramo
-Neblina Metaltail,Metallura odomae,nebmet1,Central Andean páramo
-Black-breasted Puffleg,Eriocnemis nigrivestis,blbpuf3,Central Andean páramo
-Carunculated Caracara,Daptrius carunculatus,carcar1,Central Andean páramo
-Rufous-fronted Parakeet,Bolborhynchus ferrugineifrons,rufpar1,Central Andean páramo
-Stout-billed Cinclodes,Cinclodes excelsior,stbcin1,Central Andean páramo
-Mouse-colored Thistletail,Asthenes griseomurina,mocthi1,Central Andean páramo
-Chestnut-bellied Cotinga,Doliornis remseni,chbcot1,Central Andean páramo
-Masked Mountain Tanager,Tephrophilus wetmorei,mamtan1,Central Andean páramo
-Black-backed Bush Tanager,Urothraupis stolzmanni,bbbtan1,Central Andean páramo
-Bearded Guan,Penelope barbata,beagua1,Southern Central Andes
-Purple-throated Sunangel,Heliangelus viola,putsun1,Southern Central Andes
-Rainbow Starfrontlet,Coeligena iris,raista1,Southern Central Andes
-Red-faced Parrot,Hapalopsittaca pyrrhops,refpar2,Southern Central Andes
-Giant Antpitta,Grallaria gigantea,giaant1,Southern Central Andes
-Crescent-faced Antpitta,Grallaricula lineifrons,crfant1,Southern Central Andes
-Orange-banded Flycatcher,Nephelomyias lintoni,orbfly1,Southern Central Andes
-White-rimmed Brushfinch,Atlapetes leucopis,wrbfin1,Southern Central Andes
-Galapagos Dove,Zenaida galapagoensis,galdov1,Galápagos Islands
-Galapagos Rail,Laterallus spilonota,galrai1,Galápagos Islands
-Lava Gull,Leucophaeus fuliginosus,lavgul1,Galápagos Islands
-Flightless Cormorant,Nannopterum harrisi,flicor1,Galápagos Islands
-Lava Heron,Butorides sundevalli,strher3,Galápagos Islands
-Galapagos Hawk,Buteo galapagoensis,galhaw1,Galápagos Islands
-Galapagos Flycatcher,Myiarchus magnirostris,galfly1,Galápagos Islands
-Brujo Flycatcher,Pyrocephalus nanus,brufly1,Galápagos Islands
-Galapagos Martin,Progne modesta,galmar1,Galápagos Islands
-Galapagos Mockingbird,Mimus parvulus,galmoc1,Galápagos Islands
-Floreana Mockingbird,Mimus trifasciatus,chamoc1,Galápagos Islands
-Española Mockingbird,Mimus macdonaldi,hoomoc1,Galápagos Islands
-San Cristobal Mockingbird,Mimus melanotis,chamoc2,Galápagos Islands
-Green Warbler-Finch,Certhidea olivacea,warfin1,Galápagos Islands
-Gray Warbler-Finch,Certhidea fusca,grywaf1,Galápagos Islands
-Vegetarian Finch,Platyspiza crassirostris,vegfin2,Galápagos Islands
-Woodpecker Finch,Camarhynchus pallidus,woofin1,Galápagos Islands
-Large Tree-Finch,Camarhynchus psittacula,latfin1,Galápagos Islands
-Medium Tree-Finch,Camarhynchus pauper,metfin1,Galápagos Islands
-Small Tree-Finch,Camarhynchus parvulus,smtfin1,Galápagos Islands
-Mangrove Finch,Camarhynchus heliobates,manfin1,Galápagos Islands
-Small Ground-Finch,Geospiza fuliginosa,smgfin1,Galápagos Islands
-Large Ground-Finch,Geospiza magnirostris,lagfin1,Galápagos Islands
-Vampire Ground-Finch,Geospiza septentrionalis,shbgrf1,Galápagos Islands
-Genovesa Ground-Finch,Geospiza acutirostris,shbgrf2,Galápagos Islands
-Sharp-beaked Ground-Finch,Geospiza difficilis,shbgrf3,Galápagos Islands
-Common Cactus-Finch,Geospiza scandens,cocfin3,Galápagos Islands
-Medium Ground-Finch,Geospiza fortis,megfin1,Galápagos Islands
-Española Ground-Finch,Geospiza conirostris,larcaf2,Galápagos Islands
-Genovesa Cactus-Finch,Geospiza propinqua,gencaf1,Galápagos Islands
-Galapagos Penguin,Spheniscus mendiculus,galpen1,Galápagos Islands
-Waved Albatross,Phoebastria irrorata,wavalb,Galápagos Islands
-Galapagos Shearwater,Puffinus subalaris,audshe3,Galápagos Islands
-Galapagos Petrel,Pterodroma phaeopygia,galpet,Galápagos Islands
-Olive-spotted Hummingbird,Talaphorus chlorocercus,olshum1,Upper Amazon-Napo lowlands
-Brown Nunlet,Nonnula brunnea,bronun1,Upper Amazon-Napo lowlands
-Cocha Antshrike,Thamnophilus praecox,cocant1,Upper Amazon-Napo lowlands
-White-masked Antbird,Pithys castaneus,whmant2,Upper Amazon-Napo lowlands
-Black-tailed Antbird,Myrmoborus melanurus,bltant1,Upper Amazon-Napo lowlands
-Ochre-striped Antpitta,Grallaria dignissima,ocsant1,Upper Amazon-Napo lowlands
-Orange-crowned Manakin,Heterocercus aurantiivertex,orcman3,Upper Amazon-Napo lowlands
-Golden-winged Tody-Flycatcher,Poecilotriccus calopterus,gowtof1,Upper Amazon-Napo lowlands
-Olive-chested Flycatcher,Myiophobus cryptoxanthus,olcfly1,Upper Amazon-Napo lowlands
-Iquitos Gnatcatcher,Polioptila clementsi,iqugna1,Upper Amazon-Napo lowlands
-Ecuadorian Cacique,Cacicus sclateri,ecucac1,Upper Amazon-Napo lowlands
-Berlepsch's Tinamou,Crypturellus berlepschi,bertin1,Chocó
-Baudo Guan,Penelope ortoni,baugua1,Chocó
-Dark-backed Wood-Quail,Odontophorus melanonotus,dbwqua1,Chocó
-Dusky Pigeon,Patagioenas goodsoni,duspig2,Chocó
-Choco Poorwill,Nyctiphrynus rosenbergi,chopoo1,Chocó
-Gorgeted Sunangel,Heliangelus strophianus,gorsun1,Chocó
-Violet-tailed Sylph,Aglaiocercus coelestis,vitsyl1,Chocó
-Hoary Puffleg,Haplophaedia lugens,hoapuf1,Chocó
-Turquoise-throated Puffleg,Eriocnemis godini,tutpuf1,Chocó
-Colorful Puffleg,Eriocnemis mirabilis,colpuf2,Chocó
-Brown Inca,Coeligena wilsoni,broinc2,Chocó
-Velvet-purple Coronet,Boissonneaua jardini,vepcor1,Chocó
-Purple-bibbed Whitetip,Urosticte benjamini,pubwhi1,Chocó
-Empress Brilliant,Heliodoxa imperatrix,empbri1,Chocó
-Purple-chested Hummingbird,Polyerata rosenbergi,puchum1,Chocó
-Banded Ground-Cuckoo,Neomorphus radiolosus,bagcuc1,Chocó
-Blue-tailed Trogon,Trogon comptus,buttro1,Chocó
-Sooty-capped Puffbird,Bucco noanamae,socpuf1,Chocó
-Choco Toucan,Ramphastos brevis,chotou1,Chocó
-Plate-billed Mountain-Toucan,Andigena laminirostris,pbmtou1,Chocó
-Orange-fronted Barbet,Capito squamatus,orfbar1,Chocó
-Five-colored Barbet,Capito quinticolor,ficbar1,Chocó
-Toucan Barbet,Semnornis ramphastinus,toubar1,Chocó
-Lita Woodpecker,Piculus litae,litwoo1,Chocó
-Choco Woodpecker,Dryobates chocoensis,chowoo1,Chocó
-Plumbeous Forest-Falcon,Micrastur plumbeus,plffal1,Chocó
-Rose-faced Parrot,Pyrilia pulchra,rofpar2,Chocó
-Bicolored Antvireo,Dysithamnus occidentalis,bicant4,Chocó
-Stub-tailed Antbird,Sipia berlepschi,sttant3,Chocó
-Rufous-crowned Antpitta,Pittasoma rufopileatum,rucant3,Chocó
-Yellow-breasted Antpitta,Grallaria flavotincta,yebant1,Chocó
-Nariño Tapaculo,Scytalopus vicinior,nartap2,Chocó
-Uniform Treehunter,Thripadectes ignobilis,unitre1,Chocó
-Fulvous-dotted Treerunner,Margarornis stellatus,fudtre1,Chocó
-Club-winged Manakin,Machaeropterus deliciosus,clwman1,Chocó
-Yellow-headed Manakin,Chloropipo flavicapilla,yehman2,Chocó
-Orange-breasted Fruiteater,Pipreola jucunda,orbfru1,Chocó
-Long-wattled Umbrellabird,Cephalopterus penduliger,lowumb1,Chocó
-Choco Vireo,Vireo masteri,chovir1,Chocó
-Beautiful Jay,Cyanolyca pulchra,beajay1,Chocó
-Munchique Wood-Wren,Henicorhina negreti,munwow1,Chocó
-Black Solitaire,Entomodestes coracinus,blasol1,Chocó
-Yellow-collared Chlorophonia,Chlorophonia flavirostris,yecchl1,Chocó
-Tanager Finch,Oreothraupis arremonops,tanfin1,Chocó
-Dusky Chlorospingus,Chlorospingus semifuscus,dubtan1,Chocó
-Red-bellied Grackle,Hypopyrrhus pyrohypogaster,rebgra1,Chocó
-Crested Ant-Tanager,Habia cristata,cratan1,Chocó
-Purplish-mantled Tanager,Iridosornis porphyrocephalus,pumtan2,Chocó
-Black-chinned Mountain Tanager,Anisognathus notabilis,bcmtan2,Chocó
-Glistening-green Tanager,Chlorochrysa phoenicotis,glgtan1,Chocó
-Multicolored Tanager,Chlorochrysa nitidissima,multan1,Chocó
-Yellow-green Tanager,Bangsia flavovirens,ygbtan1,Chocó
-Gold-ringed Tanager,Bangsia aureocincta,gortan1,Chocó
-Moss-backed Tanager,Bangsia edwardsi,mobtan1,Chocó
-Golden-chested Tanager,Bangsia rothschildi,goctan1,Chocó
-Black-and-gold Tanager,Bangsia melanochlamys,bagtan2,Chocó
-Blue-whiskered Tanager,Tangara johannae,blwtan1,Chocó
-Scarlet-and-white Tanager,Chrysothlypis salmoni,sawtan1,Chocó
-Scarlet-breasted Dacnis,Dacnis berlepschi,scbdac1,Chocó
-Turquoise Dacnis,Dacnis hartlaubi,turdac1,Chocó
-Indigo Flowerpiercer,Diglossa indigotica,indflo1,Chocó
-Chestnut-bellied Flowerpiercer,Diglossa gloriosissima,chbflo1,Chocó
-Chestnut Wood-Quail,Odontophorus hyperythrus,chwqua1,Northern Central Andes
-Black-thighed Puffleg,Eriocnemis derbyi,bltpuf1,Northern Central Andes
-Rusty-faced Parrot,Hapalopsittaca amazonina,rufpar2,Northern Central Andes
-Indigo-winged Parrot,Hapalopsittaca fuertesi,inwpar1,Northern Central Andes
-Giant Antpitta,Grallaria gigantea,giaant1,Northern Central Andes
-Bicolored Antpitta,Grallaria rufocinerea,bicant3,Northern Central Andes
-Brown-banded Antpitta,Grallaria milleri,brbant1,Northern Central Andes
-Crescent-faced Antpitta,Grallaricula lineifrons,crfant1,Northern Central Andes
-White-rimmed Brushfinch,Atlapetes leucopis,wrbfin1,Northern Central Andes
-Ecuadorian Piedtail,Phlogophilus hemileucurus,ecupie1,Ecuador-Peru East Andes
-Rufous-vented Whitetip,Urosticte ruficrissa,ruvwhi1,Ecuador-Peru East Andes
-Pink-throated Brilliant,Heliodoxa gularis,pitbri1,Ecuador-Peru East Andes
-Napo Sabrewing,Campylopterus villaviscensio,napsab1,Ecuador-Peru East Andes
-Cinnamon Screech-Owl,Megascops petersoni,cinsco1,Ecuador-Peru East Andes
-Coppery-chested Jacamar,Galbula pastazae,cocjac2,Ecuador-Peru East Andes
-Speckle-chested Piculet,Picumnus steindachneri,spcpic1,Ecuador-Peru East Andes
-White-necked Parakeet,Pyrrhura albipectus,whnpar1,Ecuador-Peru East Andes
-Bicolored Antvireo,Dysithamnus occidentalis,bicant4,Ecuador-Peru East Andes
-Peruvian Antpitta,Grallaricula peruviana,perant1,Ecuador-Peru East Andes
-Equatorial Graytail,Xenerpestes singularis,equgra1,Ecuador-Peru East Andes
-Yellow-headed Manakin,Chloropipo flavicapilla,yehman2,Ecuador-Peru East Andes
-Black-chested Fruiteater,Pipreola lubomirskii,blcfru1,Ecuador-Peru East Andes
-Masked Fruiteater,Pipreola pulchra,masfru1,Ecuador-Peru East Andes
-Ecuadorian Tyrannulet,Phylloscartes gualaquizae,ecutyr1,Ecuador-Peru East Andes
-Red-billed Tyrannulet,Zimmerius cinereicapilla,rebtyr2,Ecuador-Peru East Andes
-Green-throated Tanager,Stilpnia argyrofenges,gnttan1,Ecuador-Peru East Andes
-Pale-browed Tinamou,Crypturellus transfasciatus,pabtin1,Tumbesian region
-White-winged Guan,Penelope albipennis,whwgua1,Tumbesian region
-Rufous-headed Chachalaca,Ortalis erythroptera,ruhcha1,Tumbesian region
-Ochre-bellied Dove,Leptotila ochraceiventris,ocbdov1,Tumbesian region
-Ecuadorian Ground Dove,Columbina buckleyi,ecgdov1,Tumbesian region
-Scrub Nightjar,Nyctidromus anthonyi,scrnig1,Tumbesian region
-Short-tailed Woodstar,Myrmia micrura,shtwoo1,Tumbesian region
-Esmeraldas Woodstar,Chaetocercus berlepschi,esmwoo2,Tumbesian region
-Tumbes Hummingbird,Thaumasius baeri,tumhum1,Tumbesian region
-Gray-backed Hawk,Pseudastur occidentalis,gybhaw2,Tumbesian region
-Ecuadorian Piculet,Picumnus sclateri,ecupic1,Tumbesian region
-Gray-cheeked Parakeet,Brotogeris pyrrhoptera,gycpar1,Tumbesian region
-Pacific Parrotlet,Forpus coelestis,pacpar2,Tumbesian region
-El Oro Parakeet,Pyrrhura orcesi,elopar1,Tumbesian region
-Red-masked Parakeet,Psittacara erythrogenys,rempar,Tumbesian region
-Chapman's Antshrike,Thamnophilus zarumae,chaant1,Tumbesian region
-Collared Antshrike,Thamnophilus bernardi,colant1,Tumbesian region
-Gray-headed Antbird,Ampelornis griseiceps,gyhant1,Tumbesian region
-Elegant Crescentchest,Melanopareia elegans,elecre1,Tumbesian region
-Watkins's Antpitta,Grallaria watkinsi,watant1,Tumbesian region
-Ecuadorian Tapaculo,Scytalopus robbinsi,ecutap1,Tumbesian region
-Coastal Miner,Geositta peruviana,coamin1,Tumbesian region
-Surf Cinclodes,Cinclodes taczanowskii,surcin1,Tumbesian region
-Rufous-necked Foliage-gleaner,Syndactyla ruficollis,rnfgle1,Tumbesian region
-Henna-hooded Foliage-gleaner,Clibanornis erythrocephalus,hhfgle1,Tumbesian region
-Blackish-headed Spinetail,Synallaxis tithys,blhspi1,Tumbesian region
-Necklaced Spinetail,Synallaxis stictothorax,necspi1,Tumbesian region
-Peruvian Plantcutter,Phytotoma raimondii,perpla1,Tumbesian region
-Slaty Becard,Pachyramphus spodiurus,slabec1,Tumbesian region
-Pacific Elaenia,Myiopagis subplacens,pacela1,Tumbesian region
-Gray-and-white Tyrannulet,Pseudelaenia leucospodia,gawtyr2,Tumbesian region
-Piura Chat-Tyrant,Ochthoeca piurae,pictyr1,Tumbesian region
-Tumbes Chat-Tyrant,Ochthoeca salvini,tumtyr2,Tumbesian region
-Gray-breasted Flycatcher,Lathrotriccus griseipectus,gybfly1,Tumbesian region
-Baird's Flycatcher,Myiodynastes bairdii,baifly1,Tumbesian region
-Rufous Flycatcher,Myiarchus semirufus,ruffly1,Tumbesian region
-Sooty-crowned Flycatcher,Myiarchus phaeocephalus,socfly2,Tumbesian region
-White-tailed Jay,Cyanocorax mystacalis,whtjay2,Tumbesian region
-Superciliated Wren,Cantorchilus superciliaris,supwre1,Tumbesian region
-Ecuadorian Thrush,Turdus maculirostris,ecuthr1,Tumbesian region
-Plumbeous-backed Thrush,Turdus reevei,plbthr2,Tumbesian region
-Saffron Siskin,Spinus siemiradzkii,safsis1,Tumbesian region
-Tumbes Sparrow,Rhynchospiza stolzmanni,tumspa1,Tumbesian region
-Black-capped Sparrow,Arremon abeillei,blcspa2,Tumbesian region
-White-headed Brushfinch,Atlapetes albiceps,whbfin1,Tumbesian region
-Pale-headed Brushfinch,Atlapetes pallidiceps,phbfin1,Tumbesian region
-Bay-crowned Brushfinch,Atlapetes seebohmi,bcbfin1,Tumbesian region
-White-edged Oriole,Icterus graceannae,wheori1,Tumbesian region
-Gray-and-gold Warbler,Myiothlypis fraseri,gagwar2,Tumbesian region
-Three-banded Warbler,Basileuterus trifasciatus,thbwar2,Tumbesian region
-Black-cowled Saltator,Saltator nigriceps,blcsal1,Tumbesian region
-Crimson-breasted Finch,Rhodospingus cruentus,crbfin1,Tumbesian region
-Drab Seedeater,Sporophila simplex,drasee1,Tumbesian region
-Cinereous Finch,Piezorina cinerea,cinfin1,Tumbesian region
-Sulphur-throated Finch,Sicalis taczanowskii,sutfin1,Tumbesian region
-Royal Sunangel,Heliangelus regalis,roysun1,Andean ridge-top forests
-Long-whiskered Owlet,Xenoglaux loweryi,lowowl1,Andean ridge-top forests
-Ash-throated Antwren,Herpsilochmus parkeri,astant1,Andean ridge-top forests
-Ochre-fronted Antpitta,Grallaricula ochraceifrons,ocfant1,Andean ridge-top forests
-Cinnamon-breasted Tody-Tyrant,Hemitriccus cinnamomeipectus,cbttyr1,Andean ridge-top forests
-Bar-winged Wood-Wren,Henicorhina leucoptera,bwwwre1,Andean ridge-top forests
-Orange-throated Tanager,Wetmorethraupis sterrhopteron,orttan1,Andean ridge-top forests
-White-winged Guan,Penelope albipennis,whwgua1,Peru endemics
-Sira Curassow,Pauxi koepckeae,horcur2,Peru endemics
-Junin Grebe,Podiceps taczanowskii,jungre1,Peru endemics
-Peruvian Pigeon,Patagioenas oenops,perpig2,Peru endemics
-Koepcke's Hermit,Phaethornis koepckeae,koeher1,Peru endemics
-Peruvian Piedtail,Phlogophilus harterti,perpie1,Peru endemics
-Bronze-tailed Comet,Polyonymus caroli,brtcom1,Peru endemics
-Gray-bellied Comet,Taphrolesbia griseiventris,gybcom1,Peru endemics
-Black-breasted Hillstar,Oreotrochilus melanogaster,blbhil1,Peru endemics
-Bearded Mountaineer,Oreonympha nobilis,beamou1,Peru endemics
-Coppery Metaltail,Metallura theresiae,copmet1,Peru endemics
-Fire-throated Metaltail,Metallura eupogon,fitmet1,Peru endemics
-Black Metaltail,Metallura phoebe,blamet1,Peru endemics
-Marvelous Spatuletail,Loddigesia mirabilis,marspa1,Peru endemics
-White-tufted Sunbeam,Aglaeactis castelnaudii,whtsun1,Peru endemics
-Purple-backed Sunbeam,Aglaeactis aliciae,pubsun1,Peru endemics
-Rufous-webbed Brilliant,Heliodoxa branickii,ruwbri1,Peru endemics
-Spot-throated Hummingbird,Thaumasius taczanowskii,spthum2,Peru endemics
-Green-and-white Hummingbird,Elliotomyia viridicauda,gawhum1,Peru endemics
-Long-whiskered Owlet,Xenoglaux loweryi,lowowl1,Peru endemics
-Scarlet-banded Barbet,Capito wallacei,scbbar2,Peru endemics
-Yellow-browed Toucanet,Aulacorhynchus huallagae,yebtou1,Peru endemics
-Speckle-chested Piculet,Picumnus steindachneri,spcpic1,Peru endemics
-Black-necked Woodpecker,Colaptes atricollis,blnwoo1,Peru endemics
-Yellow-faced Parrotlet,Forpus xanthops,yefpar2,Peru endemics
-Creamy-bellied Antwren,Herpsilochmus motacilloides,crbant1,Peru endemics
-Ash-throated Antwren,Herpsilochmus parkeri,astant1,Peru endemics
-Allpahuayo Antbird,Percnostola arenarum,allant1,Peru endemics
-Cordillera Azul Antbird,Myrmoderus eowilsoni,whiant1, Peru endemics
-White-masked Antbird,Pithys castaneus,whmant2,Peru endemics
-Pale-billed Antpitta,Grallaria carrikeri,pabant1,Peru endemics
-Rusty-tinged Antpitta,Grallaria przewalskii,rutant5,Peru endemics
-Bay Antpitta,Grallaria capitalis,bayant1,Peru endemics
-Red-and-white Antpitta,Grallaria erythroleuca,rawant1,Peru endemics
-Chestnut Antpitta,Grallaria blakei,cheant2,Peru endemics
-Urubamba Antpitta,Grallaria occabambae,rufant10,Peru endemics
-Cajamarca Antpitta,Grallaria cajamarcae,rufant8, Peru endemics
-Chachapoyas Antpitta,Grallaria gravesi,chaant5,Peru endemics
-Panao Antpitta,Grallaria oneilli,panant1,Peru endemics
-Junin Antpitta,Grallaria obscura,rufant9,Peru endemics
-Oxapampa Antpitta,Grallaria centralis,oxaant1,Peru endemics
-Ayacucho Antpitta,Grallaria ayacuchensis,ayaant1,Peru endemics
-Ochre-fronted Antpitta,Grallaricula ochraceifrons,ocfant1,Peru endemics
-Ancash Tapaculo,Scytalopus affinis,anctap1,Peru endemics
-White-winged Tapaculo,Scytalopus krabbei,whwtap1,Peru endemics
-Vilcabamba Tapaculo,Scytalopus urubambae,viltap1,Peru endemics
-Ampay Tapaculo,Scytalopus whitneyi,amptap1,Peru endemics
-Jalca Tapaculo,Scytalopus frankeae,miltap1,Peru endemics
-Neblina Tapaculo,Scytalopus altirostris,nebtap1,Peru endemics
-Rufous-vented Tapaculo,Scytalopus femoralis,ruvtap1,Peru endemics
-Utcubamba Tapaculo,Scytalopus intermedius,blatap2,Peru endemics
-Large-footed Tapaculo,Scytalopus macropus,laftap1,Peru endemics
-Junin Tapaculo,Scytalopus gettyae,juntap1,Peru endemics
-Unicolored Tapaculo,Scytalopus unicolor,unitap1,Peru endemics
-Tschudi's Tapaculo,Scytalopus acutirostris,tsctap1,Peru endemics
-Coastal Miner,Geositta peruviana,coamin1,Peru endemics
-Thick-billed Miner,Geositta crassirostris,thbmin1,Peru endemics
-Dark-winged Miner,Geositta saxicolina,dawmin1,Peru endemics
-Striated Earthcreeper,Geocerthia serrana,strear1,Peru endemics
-White-bellied Cinclodes,Cinclodes palliatus,whbcin1,Peru endemics
-Surf Cinclodes,Cinclodes taczanowskii,surcin1,Peru endemics
-Rusty-crowned Tit-Spinetail,Leptasthenura pileata,rctspi1,Peru endemics
-White-browed Tit-Spinetail,Leptasthenura xenothorax,wbtspi1,Peru endemics
-Chestnut-backed Thornbird,Phacellodomus dorsalis,chbtho1,Peru endemics
-Junin Canastero,Asthenes virgata,juncan1,Peru endemics
-Ayacucho Thistletail,Asthenes ayacuchensis,vilthi3,Peru endemics
-Vilcabamba Thistletail,Asthenes vilcabambae,vilthi2,Peru endemics
-Rusty-fronted Canastero,Asthenes ottonis,rufcan1,Peru endemics
-Eye-ringed Thistletail,Asthenes palpebralis,eyrthi1,Peru endemics
-Russet-mantled Softtail,Cranioleuca berlepschi,rumsof1,Peru endemics
-Marcapata Spinetail,Cranioleuca marcapatae,marspi2,Peru endemics
-Vilcabamba Spinetail,Cranioleuca weskei,marspi1,Peru endemics
-Creamy-crested Spinetail,Cranioleuca albicapilla,crcspi1,Peru endemics
-Cactus Canastero,Pseudasthenes cactorum,caccan1,Peru endemics
-Great Spinetail,Synallaxis hypochondriaca,grespi2,Peru endemics
-Chinchipe Spinetail,Synallaxis chinchipensis,necspi3,Peru endemics
-Russet-bellied Spinetail,Synallaxis zimmeri,rubspi3,Peru endemics
-Apurimac Spinetail,Synallaxis courseni,apuspi1,Peru endemics
-Cerulean-capped Manakin,Lepidothrix coeruleocapilla,cecman1,Peru endemics
-Painted Manakin,Machaeropterus eckelberryi,paiman1,Peru endemics
-Masked Fruiteater,Pipreola pulchra,masfru1,Peru endemics
-White-cheeked Cotinga,Zaratornis stresemanni,whccot1,Peru endemics
-Peruvian Plantcutter,Phytotoma raimondii,perpla1,Peru endemics
-Bay-vented Cotinga,Doliornis sclateri,bavcot1,Peru endemics
-Inca Flycatcher,Leptopogon taczanowskii,incfly1,Peru endemics
-Johnson's Tody-Flycatcher,Poecilotriccus luluae,johtot1,Peru endemics
-Black-backed Tody-Flycatcher,Poecilotriccus pulchellus,bkbtof1,Peru endemics
-Mishana Tyrannulet,Zimmerius villarejoi,mistyr1,Peru endemics
-Unstreaked Tit-Tyrant,Uromyias agraphia,unstit1,Peru endemics
-Rufous Flycatcher,Myiarchus semirufus,ruffly1,Peru endemics
-Piura Chat-Tyrant,Ochthoeca piurae,pictyr1,Peru endemics
-Inca Wren,Pheugopedius eisenmanni,incwre1,Peru endemics
-Peruvian Wren,Cinnycerthia peruana,perwre1,Peru endemics
-Iquitos Gnatcatcher,Polioptila clementsi,iqugna1,Peru endemics
-Rufous-eared Brushfinch,Atlapetes rufigenis,rebfin1,Peru endemics
-Rusty-bellied Brushfinch,Atlapetes nationi,rbbfin1,Peru endemics
-Apurimac Brushfinch,Atlapetes forbesi,apubrf1,Peru endemics
-Black-spectacled Brushfinch,Atlapetes melanopsis,bksbrf1,Peru endemics
-Vilcabamba Brushfinch,Atlapetes terborghi,vilbrf1,Peru endemics
-Cuzco Brushfinch,Atlapetes canigenis,cuzbrf1,Peru endemics
-Selva Cacique,Cacicus koepckeae,selcac1,Peru endemics
-Black-bellied Tanager,Ramphocelus melanogaster,bkbtan1,Peru endemics
-Cinereous Finch,Piezorina cinerea,cinfin1,Peru endemics
-Black-billed Cnemoscopus, Cnemoscopus chrysogaster,gyhbut3,Peru endemics
-Rufous-browed Hemispingus,Poospiza rufosuperciliaris,rubhem1,Peru endemics
-Rufous-breasted Warbling Finch,Poospiza rubecula,rbwfin1,Peru endemics
-Chestnut-breasted Mountain Finch,Poospizopsis caesar,cbmfin1,Peru endemics
-Parodi's Hemispingus,Kleinothraupis parodii,parhem1,Peru endemics
-Brown-flanked Tanager,Thlypopsis pectoralis,brftan1,Peru endemics
-Plain-tailed Warbling Finch,Microspingus alticola,ptwfin1,Peru endemics
-Pardusco,Nephelornis oneilli,pardus2,Peru endemics
-Great Inca-Finch,Incaspiza pulchra,grifin1,Peru endemics
-Rufous-backed Inca-Finch,Incaspiza personata,rbifin1,Peru endemics
-Gray-winged Inca-Finch,Incaspiza ortizi,gywinf1,Peru endemics
-Buff-bridled Inca-Finch,Incaspiza laeta,bbifin1,Peru endemics
-Little Inca-Finch,Incaspiza watkinsi,liifin1,Peru endemics
-Yellow-scarfed Tanager,Iridosornis reinhardti,yestan1,Peru endemics
-Streak-crowned Mountain Tanager,Dubusia stictocephala,bubmot1,Peru endemics
-Golden-backed Mountain Tanager,Cnemathraupis aureodorsalis,gbmtan1,Peru endemics
-Sira Tanager,Stilpnia phillipsi,sirtan1,Peru endemics
-Cauca Guan,Penelope perspicax,caugua1,Colombia endemics
-Chestnut-winged Chachalaca,Ortalis garrula,chwcha1,Colombia endemics
-Colombian Chachalaca,Ortalis columbiana,colcha1,Colombia endemics
-Blue-billed Curassow,Crax alberti,bubcur1,Colombia endemics
-Chestnut Wood-Quail,Odontophorus hyperythrus,chwqua1,Colombia endemics
-Gorgeted Wood-Quail,Odontophorus strophium,gowqua1,Colombia endemics
-Bogota Rail,Rallus semiplumbeus,bograi1,Colombia endemics
-Tolima Dove,Leptotila conoveri,toldov1,Colombia endemics
-Santa Marta Screech-Owl,Megascops gilesi,samsco1,Colombia endemics
-Santa Marta Blossomcrown,Anthocephala floriceps,samblo1,Colombia endemics
-Tolima Blossomcrown,Anthocephala berlepschi,tolblo1,Colombia endemics
-Buffy Helmetcrest,Oxypogon stuebelii,bufhel1,Colombia endemics
-Blue-bearded Helmetcrest,Oxypogon cyanolaemus,bubhel1,Colombia endemics
-Green-bearded Helmetcrest,Oxypogon guerinii,gnbhel1,Colombia endemics
-Black-backed Thornbill,Ramphomicron dorsale,blbtho1,Colombia endemics
-Colorful Puffleg,Eriocnemis mirabilis,colpuf2,Colombia endemics
-Black Inca,Coeligena prunellei,blainc1,Colombia endemics
-White-tailed Starfrontlet,Coeligena phalerata,whtsta1,Colombia endemics
-Gorgeted Puffleg,Eriocnemis isabellae,gorpuf1,Colombia endemics
-Santa Marta Woodstar,Chaetocercus astreans,samwoo2,Colombia endemics
-Chiribiquete Emerald,Chlorostilbon olivaresi,chieme1,Colombia endemics
-Santa Marta Sabrewing,Campylopterus phainopeplus,samsab1,Colombia endemics
-Indigo-capped Hummingbird,Saucerottia cyanifrons,inchum1,Colombia endemics
-Sapphire-bellied Hummingbird,Chrysuronia lilliae,sabhum1,Colombia endemics
-Chestnut-bellied Hummingbird,Saucerottia castaneiventris,chbhum1,Colombia endemics
-Golden-bellied Starfrontlet,Coeligena bonapartei,gobsta1,Colombia endemics
-Dusky Starfrontlet,Coeligena orina,dussta1,Colombia endemics
-Sooty-capped Puffbird,Bucco noanamae,socpuf1,Colombia endemics
-White-mantled Barbet,Capito hypoleucus,whmbar1,Colombia endemics
-Grayish Piculet,Picumnus granadensis,grapic1,Colombia endemics
-Beautiful Woodpecker,Melanerpes pulcher,beawoo2,Colombia endemics
-Indigo-winged Parrot,Hapalopsittaca fuertesi,inwpar1,Colombia endemics
-Yellow-eared Parrot,Ognorhynchus icterotis,yeepar1,Colombia endemics
-Santa Marta Parakeet,Pyrrhura viridicata,sampar1,Colombia endemics
-Brown-breasted Parakeet,Pyrrhura calliptera,brbpar2,Colombia endemics
-Rufous-fronted Parakeet,Bolborhynchus ferrugineifrons,rufpar1,Colombia endemics
-Turquoise-winged Parrotlet,Forpus spengeli,buwpar1,Colombia endemics
-Santa Marta Antbird,Drymophila hellmayri,samant2,Colombia endemics
-East Andean Antbird,Drymophila caudata,lotant1,Colombia endemics
-Parker's Antbird,Cercomacroides parkeri,parant2,Colombia endemics
-Brown-banded Antpitta,Grallaria milleri,brbant1,Colombia endemics
-Santa Marta Antpitta,Grallaria bangsi,samant1,Colombia endemics
-Cundinamarca Antpitta,Grallaria kaestneri,cunant1,Colombia endemics
-Urrao Antpitta,Grallaria urraoensis,antant1,Colombia endemics
-Boyaca Antpitta,Grallaria alticola,tawant2,Colombia endemics
-Paramillo Tapaculo,Scytalopus canus,partap1,Colombia endemics
-Santa Marta Tapaculo,Scytalopus sanctaemartae,samtap1,Colombia endemics
-Magdalena Tapaculo,Scytalopus rodriguezi,upmtap1,Colombia endemics
-Tatama Tapaculo,Scytalopus alvarezlopezi,alptap1,Colombia endemics
-Stiles's Tapaculo,Scytalopus stilesi,stitap1,Colombia endemics
-Brown-rumped Tapaculo,Scytalopus latebricola,brrtap1,Colombia endemics
-Santa Marta Foliage-gleaner,Clibanornis rufipectus,samfog1,Colombia endemics
-Silvery-throated Spinetail,Synallaxis subpudica,sitspi1,Colombia endemics
-Rusty-headed Spinetail,Synallaxis fuscorufa,ruhspi1,Colombia endemics
-Streak-capped Spinetail,Cranioleuca hellmayri,stcspi1,Colombia endemics
-Antioquia Bristle-Tyrant,Pogonotriccus lanyoni,anbtyr1,Colombia endemics
-Santa Marta Bush-Tyrant,Myiotheretes pernix,smbtyr1,Colombia endemics
-Apical Flycatcher,Myiarchus apicalis,apifly1,Colombia endemics
-Chestnut-capped Piha,Lipaugus weberi,chcpih1,Colombia endemics
-Yellow-headed Manakin,Chloropipo flavicapilla,yehman2,Colombia endemics
-San Andres Vireo,Vireo caribaeus,stavir1,Colombia endemics
-Santa Marta Wren,Troglodytes monticola,samwre1,Colombia endemics
-Apolinar's Wren,Cistothorus apolinari,apowre1,Colombia endemics
-Antioquia Wren,Thryophilus sernai,antwre2,Colombia endemics
-Niceforo's Wren,Thryophilus nicefori,nicwre1,Colombia endemics
-Hermit Wood-Wren,Henicorhina anachoreta,gybwow3,Colombia endemics
-Munchique Wood-Wren,Henicorhina negreti,munwow1,Colombia endemics
-Black-and-gold Tanager,Bangsia melanochlamys,bagtan2,Colombia endemics
-Gold-ringed Tanager,Bangsia aureocincta,gortan1,Colombia endemics
-Black-cheeked Mountain Tanager,Anisognathus melanogenys,bkcmot1,Colombia endemics
-Turquoise Dacnis,Dacnis hartlaubi,turdac1,Colombia endemics
-Chestnut-bellied Flowerpiercer,Diglossa gloriosissima,chbflo1,Colombia endemics
-Multicolored Tanager,Chlorochrysa nitidissima,multan1,Colombia endemics
-Antioquia Brushfinch,Atlapetes blancae,antbrf1,Colombia endemics
-Sierra Nevada Brushfinch,Arremon basilicus,sthbrf4,Colombia endemics
-Santa Marta Brushfinch,Atlapetes melanocephalus,smbfin1,Colombia endemics
-Yellow-headed Brushfinch,Atlapetes flaviceps,yehbrf1,Colombia endemics
-Dusky-headed Brushfinch,Atlapetes fuscoolivaceus,dhbfin1,Colombia endemics
-Sooty Ant-Tanager,Driophlox gutturalis,soatan1,Colombia endemics
-Crested Ant-Tanager,Driophlox cristata,cratan1,Colombia endemics
-Santa Marta Warbler,Myiothlypis basilica,samwar1,Colombia endemics
-White-lored Warbler,Myiothlypis conspicillata,whlwar1,Colombia endemics
-Yellow-crowned Redstart,Myioborus flavivertex,yecred1,Colombia endemics
-Baudo Oropendola,Psarocolius cassini,bauoro2,Colombia endemics
-Mountain Grackle,Macroagelaius subalaris,mougra1,Colombia endemics
-Red-bellied Grackle,Hypopyrrhus pyrohypogaster,rebgra1,Colombia endemics
-Velvet-fronted Euphonia,Euphonia concinna,vefeup1,Colombia endemics
-Pale-browed Tinamou,Crypturellus transfasciatus,pabtin1,Ecuador semi-endemics
-Rufous-headed Chachalaca,Ortalis erythroptera,ruhcha1,Ecuador semi-endemics
-Dark-backed Wood-Quail,Odontophorus melanonotus,dbwqua1,Ecuador semi-endemics
-Ecuadorian Ground Dove,Columbina buckleyi,ecgdov1,Ecuador semi-endemics
-Ochre-bellied Dove,Leptotila ochraceiventris,ocbdov1,Ecuador semi-endemics
-Scrub Nightjar,Nyctidromus anthonyi,scrnig1,Ecuador semi-endemics
-Hoary Puffleg,Haplophaedia lugens,hoapuf1,Ecuador semi-endemics
-Green-backed Hillstar,Urochroa leucura,whthil3,Ecuador semi-endemics
-Ecuadorian Piedtail,Phlogophilus hemileucurus,ecupie1,Ecuador semi-endemics
-Gorgeted Sunangel,Heliangelus strophianus,gorsun1,Ecuador semi-endemics
-Ecuadorian Hillstar,Oreotrochilus chimborazo,ecuhil1,Ecuador semi-endemics
-Napo Sabrewing,Campylopterus villaviscensio,napsab1,Ecuador semi-endemics
-Gray-backed Hawk,Pseudastur occidentalis,gybhaw2,Ecuador semi-endemics
-Ecuadorian Trogon,Trogon mesurus,bkttro2,Ecuador semi-endemics
-Coppery-chested Jacamar,Galbula pastazae,cocjac2,Ecuador semi-endemics
-Plate-billed Mountain-Toucan,Andigena laminirostris,pbmtou1,Ecuador semi-endemics
-Orange-fronted Barbet,Capito squamatus,orfbar1,Ecuador semi-endemics
-Ecuadorian Piculet,Picumnus sclateri,ecupic1,Ecuador semi-endemics
-Guayaquil Woodpecker,Campephilus gayaquilensis,guawoo2,Ecuador semi-endemics
-Gray-cheeked Parakeet,Brotogeris pyrrhoptera,gycpar1,Ecuador semi-endemics
-Red-faced Parrot,Hapalopsittaca pyrrhops,refpar2,Ecuador semi-endemics
-White-necked Parakeet,Pyrrhura albipectus,whnpar1,Ecuador semi-endemics
-Red-masked Parakeet,Psittacara erythrogenys,rempar,Ecuador semi-endemics
-Black-chested Fruiteater,Pipreola lubomirskii,blcfru1,Ecuador semi-endemics
-Cryptic Becard,Pachyramphus salvini,bawbec6,Ecuador semi-endemics
-Ecuadorian Tyrannulet,Phylloscartes gualaquizae,ecutyr1,Ecuador semi-endemics
-Cinnamon-breasted Tody-Tyrant,Hemitriccus cinnamomeipectus,cbttyr1,Ecuador semi-endemics
-Orange-banded Flycatcher,Nephelomyias lintoni,orbfly1,Ecuador semi-endemics
-Choco Tyrannulet,Zimmerius albigularis,chotyr1,Ecuador semi-endemics
-Coopmans's Elaenia,Elaenia brachyptera,cooela1,Ecuador semi-endemics
-Sooty-crowned Flycatcher,Myiarchus phaeocephalus,socfly2,Ecuador semi-endemics
-Ochraceous Attila,Attila torridus,ochatt1,Ecuador semi-endemics
-Gray-breasted Flycatcher,Lathrotriccus griseipectus,gybfly1,Ecuador semi-endemics
-Cocha Antshrike,Thamnophilus praecox,cocant1,Ecuador semi-endemics
-Peruvian Antpitta,Grallaricula peruviana,perant1,Ecuador semi-endemics
-Giant Antpitta,Grallaria gigantea,giaant1,Ecuador semi-endemics
-Watkins's Antpitta,Grallaria watkinsi,watant1,Ecuador semi-endemics
-Jocotoco Antpitta,Grallaria ridgelyi,jocant1,Ecuador semi-endemics
-Loja Tapaculo,Scytalopus androstictus,partap4,Ecuador semi-endemics
-Chusquea Tapaculo,Scytalopus parkeri,chutap2,Ecuador semi-endemics
-Stout-billed Cinclodes,Cinclodes excelsior,stbcin1,Ecuador semi-endemics
-Mouse-colored Thistletail,Asthenes griseomurina,mocthi1,Ecuador semi-endemics
-Equatorial Graytail,Xenerpestes singularis,equgra1,Ecuador semi-endemics
-Blackish-headed Spinetail,Synallaxis tithys,blhspi1,Ecuador semi-endemics
-Turquoise Jay,Cyanolyca turcosa,turjay1,Ecuador semi-endemics
-Plumbeous-backed Thrush,Turdus reevei,plbthr2,Ecuador semi-endemics
-Ecuadorian Thrush,Turdus maculirostris,ecuthr1,Ecuador semi-endemics
-Saffron Siskin,Spinus siemiradzkii,safsis1,Ecuador semi-endemics
-White-rimmed Brushfinch,Atlapetes leucopis,wrbfin1,Ecuador semi-endemics
-Gray-and-gold Warbler,Myiothlypis fraseri,gagwar2,Ecuador semi-endemics
-Ecuadorian Seedeater,Amaurospiza aequatorialis,blusee4,Ecuador semi-endemics
-Scarlet-breasted Dacnis,Dacnis berlepschi,scbdac1,Ecuador semi-endemics
-Crimson-breasted Finch,Rhodospingus cruentus,crbfin1,Ecuador semi-endemics
+cornell_name,english_name,scientific_name,species_code,region
+Black-breasted Puffleg,Black-breasted Puffleg,Eriocnemis nigrivestis,blbpuf3,Ecuador mainland endemics
+Blue-throated Hillstar,Blue-throated Hillstar,Oreotrochilus cyanolaemus,buthil1,Ecuador mainland endemics
+Violet-throated Metaltail,Violet-throated Metaltail,Metallura baroni,vitmet1,Ecuador mainland endemics
+Esmeraldas Woodstar,Esmeraldas Woodstar,Chaetocercus berlepschi,esmwoo2,Ecuador mainland endemics
+Lilacine Amazon,Lilacine Amazon,Amazona lilacina,relpar9,Ecuador mainland endemics
+El Oro Parakeet,El Oro Parakeet,Pyrrhura orcesi,elopar1,Ecuador mainland endemics
+Ecuadorian Tapaculo,El Oro Tapaculo,Scytalopus robbinsi,ecutap1,Ecuador mainland endemics
+Pale-headed Brushfinch,Pale-headed Brushfinch,Atlapetes pallidiceps,phbfin1,Ecuador mainland endemics
+Green-bearded Helmetcrest,Green-bearded Helmetcrest,Oxypogon guerinii,gnbhel1,Central Andean páramo
+Violet-throated Metaltail,Violet-throated Metaltail,Metallura baroni,vitmet1,Central Andean páramo
+Neblina Metaltail,Neblina Metaltail,Metallura odomae,nebmet1,Central Andean páramo
+Black-breasted Puffleg,Black-breasted Puffleg,Eriocnemis nigrivestis,blbpuf3,Central Andean páramo
+Carunculated Caracara,Carunculated Caracara,Daptrius carunculatus,carcar1,Central Andean páramo
+Rufous-fronted Parakeet,Rufous-fronted Parakeet,Bolborhynchus ferrugineifrons,rufpar1,Central Andean páramo
+Stout-billed Cinclodes,Stout-billed Cinclodes,Cinclodes excelsior,stbcin1,Central Andean páramo
+Mouse-colored Thistletail,Mouse-colored Thistletail,Asthenes griseomurina,mocthi1,Central Andean páramo
+Chestnut-bellied Cotinga,Chestnut-bellied Cotinga,Doliornis remseni,chbcot1,Central Andean páramo
+Masked Mountain Tanager,Masked Mountain Tanager,Tephrophilus wetmorei,mamtan1,Central Andean páramo
+Black-backed Bush Tanager,Black-backed Bush Tanager,Urothraupis stolzmanni,bbbtan1,Central Andean páramo
+Bearded Guan,Bearded Guan,Penelope barbata,beagua1,Southern Central Andes
+Purple-throated Sunangel,Purple-throated Sunangel,Heliangelus viola,putsun1,Southern Central Andes
+Rainbow Starfrontlet,Rainbow Starfrontlet,Coeligena iris,raista1,Southern Central Andes
+Red-faced Parrot,Red-faced Parrot,Hapalopsittaca pyrrhops,refpar2,Southern Central Andes
+Giant Antpitta,Giant Antpitta,Grallaria gigantea,giaant1,Southern Central Andes
+Crescent-faced Antpitta,Crescent-faced Antpitta,Grallaricula lineifrons,crfant1,Southern Central Andes
+Orange-banded Flycatcher,Orange-banded Flycatcher,Nephelomyias lintoni,orbfly1,Southern Central Andes
+White-rimmed Brushfinch,White-rimmed Brushfinch,Atlapetes leucopis,wrbfin1,Southern Central Andes
+Galapagos Dove,Galapagos Dove,Zenaida galapagoensis,galdov1,Galápagos Islands
+Galapagos Rail,Galapagos Crake,Laterallus spilonota,galrai1,Galápagos Islands
+Lava Gull,Lava Gull,Leucophaeus fuliginosus,lavgul1,Galápagos Islands
+Flightless Cormorant,Flightless Cormorant,Nannopterum harrisi,flicor1,Galápagos Islands
+Lava Heron,Lava Heron,Butorides sundevalli,strher3,Galápagos Islands
+Galapagos Hawk,Galapagos Hawk,Buteo galapagoensis,galhaw1,Galápagos Islands
+Galapagos Flycatcher,Galapagos Flycatcher,Myiarchus magnirostris,galfly1,Galápagos Islands
+Brujo Flycatcher,Brujo Flycatcher,Pyrocephalus nanus,brufly1,Galápagos Islands
+Galapagos Martin,Galapagos Martin,Progne modesta,galmar1,Galápagos Islands
+Galapagos Mockingbird,Galapagos Mockingbird,Mimus parvulus,galmoc1,Galápagos Islands
+Floreana Mockingbird,Floreana Mockingbird,Mimus trifasciatus,chamoc1,Galápagos Islands
+Española Mockingbird,Española Mockingbird,Mimus macdonaldi,hoomoc1,Galápagos Islands
+San Cristobal Mockingbird,San Cristobal Mockingbird,Mimus melanotis,chamoc2,Galápagos Islands
+Green Warbler-Finch,Green Warbler-Finch,Certhidea olivacea,warfin1,Galápagos Islands
+Gray Warbler-Finch,Grey Warbler-Finch,Certhidea fusca,grywaf1,Galápagos Islands
+Vegetarian Finch,Vegetarian Finch,Platyspiza crassirostris,vegfin2,Galápagos Islands
+Woodpecker Finch,Woodpecker Finch,Camarhynchus pallidus,woofin1,Galápagos Islands
+Large Tree-Finch,Large Tree-Finch,Camarhynchus psittacula,latfin1,Galápagos Islands
+Medium Tree-Finch,Medium Tree-Finch,Camarhynchus pauper,metfin1,Galápagos Islands
+Small Tree-Finch,Small Tree-Finch,Camarhynchus parvulus,smtfin1,Galápagos Islands
+Mangrove Finch,Mangrove Finch,Camarhynchus heliobates,manfin1,Galápagos Islands
+Small Ground-Finch,Small Ground-Finch,Geospiza fuliginosa,smgfin1,Galápagos Islands
+Large Ground-Finch,Large Ground-Finch,Geospiza magnirostris,lagfin1,Galápagos Islands
+Vampire Ground-Finch,Vampire Ground-Finch,Geospiza septentrionalis,shbgrf1,Galápagos Islands
+Genovesa Ground-Finch,Genovesa Ground-Finch,Geospiza acutirostris,shbgrf2,Galápagos Islands
+Sharp-beaked Ground-Finch,Sharp-beaked Ground-Finch,Geospiza difficilis,shbgrf3,Galápagos Islands
+Common Cactus-Finch,Common Cactus-Finch,Geospiza scandens,cocfin3,Galápagos Islands
+Medium Ground-Finch,Medium Ground-Finch,Geospiza fortis,megfin1,Galápagos Islands
+Española Ground-Finch,Espanola Ground-Finch,Geospiza conirostris,larcaf2,Galápagos Islands
+Genovesa Cactus-Finch,Genovesa Cactus-Finch,Geospiza propinqua,gencaf1,Galápagos Islands
+Galapagos Penguin,Galapagos Penguin,Spheniscus mendiculus,galpen1,Galápagos Islands
+Waved Albatross,Waved Albatross,Phoebastria irrorata,wavalb,Galápagos Islands
+Galapagos Shearwater,Galapagos Shearwater,Puffinus subalaris,audshe3,Galápagos Islands
+Galapagos Petrel,Galapagos Petrel,Pterodroma phaeopygia,galpet,Galápagos Islands
+Olive-spotted Hummingbird,Olive-spotted Hummingbird,Talaphorus chlorocercus,olshum1,Upper Amazon-Napo lowlands
+Brown Nunlet,Brown Nunlet,Nonnula brunnea,bronun1,Upper Amazon-Napo lowlands
+Cocha Antshrike,Cocha Antshrike,Thamnophilus praecox,cocant1,Upper Amazon-Napo lowlands
+White-masked Antbird,White-masked Antbird,Pithys castaneus,whmant2,Upper Amazon-Napo lowlands
+Black-tailed Antbird,Black-tailed Antbird,Myrmoborus melanurus,bltant1,Upper Amazon-Napo lowlands
+Ochre-striped Antpitta,Ochre-striped Antpitta,Grallaria dignissima,ocsant1,Upper Amazon-Napo lowlands
+Orange-crowned Manakin,Orange-crested Manakin,Heterocercus aurantiivertex,orcman3,Upper Amazon-Napo lowlands
+Golden-winged Tody-Flycatcher,Golden-winged Tody-Flycatcher,Poecilotriccus calopterus,gowtof1,Upper Amazon-Napo lowlands
+Olive-chested Flycatcher,Olive-chested Flycatcher,Myiophobus cryptoxanthus,olcfly1,Upper Amazon-Napo lowlands
+Iquitos Gnatcatcher,Iquitos Gnatcatcher,Polioptila clementsi,iqugna1,Upper Amazon-Napo lowlands
+Ecuadorian Cacique,Ecuadorian Cacique,Cacicus sclateri,ecucac1,Upper Amazon-Napo lowlands
+Berlepsch's Tinamou,Berlepsch's Tinamou,Crypturellus berlepschi,bertin1,Chocó
+Baudo Guan,Baudo Guan,Penelope ortoni,baugua1,Chocó
+Dark-backed Wood-Quail,Dark-backed Wood-Quail,Odontophorus melanonotus,dbwqua1,Chocó
+Dusky Pigeon,Dusky Pigeon,Patagioenas goodsoni,duspig2,Chocó
+Choco Poorwill,Choco Poorwill,Nyctiphrynus rosenbergi,chopoo1,Chocó
+Gorgeted Sunangel,Gorgeted Sunangel,Heliangelus strophianus,gorsun1,Chocó
+Violet-tailed Sylph,Violet-tailed Sylph,Aglaiocercus coelestis,vitsyl1,Chocó
+Hoary Puffleg,Hoary Puffleg,Haplophaedia lugens,hoapuf1,Chocó
+Turquoise-throated Puffleg,Turquoise-throated Puffleg,Eriocnemis godini,tutpuf1,Chocó
+Colorful Puffleg,Colorful Puffleg,Eriocnemis mirabilis,colpuf2,Chocó
+Brown Inca,Brown Inca,Coeligena wilsoni,broinc2,Chocó
+Velvet-purple Coronet,Velvet-purple Coronet,Boissonneaua jardini,vepcor1,Chocó
+Purple-bibbed Whitetip,Purple-bibbed Whitetip,Urosticte benjamini,pubwhi1,Chocó
+Empress Brilliant,Empress Brilliant,Heliodoxa imperatrix,empbri1,Chocó
+Purple-chested Hummingbird,Purple-chested Hummingbird,Polyerata rosenbergi,puchum1,Chocó
+Banded Ground-Cuckoo,Banded Ground-Cuckoo,Neomorphus radiolosus,bagcuc1,Chocó
+Blue-tailed Trogon,Choco Trogon,Trogon comptus,buttro1,Chocó
+Sooty-capped Puffbird,Sooty-capped Puffbird,Bucco noanamae,socpuf1,Chocó
+Choco Toucan,Choco Toucan,Ramphastos brevis,chotou1,Chocó
+Plate-billed Mountain-Toucan,Plate-billed Mountain-Toucan,Andigena laminirostris,pbmtou1,Chocó
+Orange-fronted Barbet,Orange-fronted Barbet,Capito squamatus,orfbar1,Chocó
+Five-colored Barbet,Five-colored Barbet,Capito quinticolor,ficbar1,Chocó
+Toucan Barbet,Toucan Barbet,Semnornis ramphastinus,toubar1,Chocó
+Lita Woodpecker,Lita Woodpecker,Piculus litae,litwoo1,Chocó
+Choco Woodpecker,Choco Woodpecker,Dryobates chocoensis,chowoo1,Chocó
+Plumbeous Forest-Falcon,Plumbeous Forest-Falcon,Micrastur plumbeus,plffal1,Chocó
+Rose-faced Parrot,Rose-faced Parrot,Pyrilia pulchra,rofpar2,Chocó
+Bicolored Antvireo,Bicolored Antvireo,Dysithamnus occidentalis,bicant4,Chocó
+Stub-tailed Antbird,Stub-tailed Antbird,Sipia berlepschi,sttant3,Chocó
+Rufous-crowned Antpitta,Rufous-crowned Antpitta,Pittasoma rufopileatum,rucant3,Chocó
+Yellow-breasted Antpitta,Yellow-breasted Antpitta,Grallaria flavotincta,yebant1,Chocó
+Nariño Tapaculo,Nariño Tapaculo,Scytalopus vicinior,nartap2,Chocó
+Uniform Treehunter,Uniform Treehunter,Thripadectes ignobilis,unitre1,Chocó
+Fulvous-dotted Treerunner,Star-chested Treerunner,Margarornis stellatus,fudtre1,Chocó
+Club-winged Manakin,Club-winged Manakin,Machaeropterus deliciosus,clwman1,Chocó
+Yellow-headed Manakin,Yellow-headed Manakin,Chloropipo flavicapilla,yehman2,Chocó
+Orange-breasted Fruiteater,Orange-breasted Fruiteater,Pipreola jucunda,orbfru1,Chocó
+Long-wattled Umbrellabird,Long-wattled Umbrellabird,Cephalopterus penduliger,lowumb1,Chocó
+Choco Vireo,Choco Vireo,Vireo masteri,chovir1,Chocó
+Beautiful Jay,Beautiful Jay,Cyanolyca pulchra,beajay1,Chocó
+Munchique Wood-Wren,Munchique Wood-Wren,Henicorhina negreti,munwow1,Chocó
+Black Solitaire,Black Solitaire,Entomodestes coracinus,blasol1,Chocó
+Yellow-collared Chlorophonia,Yellow-collared Chlorophonia,Chlorophonia flavirostris,yecchl1,Chocó
+Tanager Finch,Tanager Finch,Oreothraupis arremonops,tanfin1,Chocó
+Dusky Chlorospingus,Dusky Chlorospingus,Chlorospingus semifuscus,dubtan1,Chocó
+Red-bellied Grackle,Red-bellied Grackle,Hypopyrrhus pyrohypogaster,rebgra1,Chocó
+Crested Ant-Tanager,Crested Ant-Tanager,Habia cristata,cratan1,Chocó
+Purplish-mantled Tanager,Purplish-mantled Tanager,Iridosornis porphyrocephalus,pumtan2,Chocó
+Black-chinned Mountain Tanager,Black-chinned Mountain Tanager,Anisognathus notabilis,bcmtan2,Chocó
+Glistening-green Tanager,Glistening-green Tanager,Chlorochrysa phoenicotis,glgtan1,Chocó
+Multicolored Tanager,Multicolored Tanager,Chlorochrysa nitidissima,multan1,Chocó
+Yellow-green Tanager,Yellow-green Tanager,Bangsia flavovirens,ygbtan1,Chocó
+Gold-ringed Tanager,Gold-ringed Tanager,Bangsia aureocincta,gortan1,Chocó
+Moss-backed Tanager,Moss-backed Tanager,Bangsia edwardsi,mobtan1,Chocó
+Golden-chested Tanager,Golden-chested Tanager,Bangsia rothschildi,goctan1,Chocó
+Black-and-gold Tanager,Black-and-gold Tanager,Bangsia melanochlamys,bagtan2,Chocó
+Blue-whiskered Tanager,Blue-whiskered Tanager,Tangara johannae,blwtan1,Chocó
+Scarlet-and-white Tanager,Scarlet-and-white Tanager,Chrysothlypis salmoni,sawtan1,Chocó
+Scarlet-breasted Dacnis,Scarlet-breasted Dacnis,Dacnis berlepschi,scbdac1,Chocó
+Turquoise Dacnis,Turquoise Dacnis,Dacnis hartlaubi,turdac1,Chocó
+Indigo Flowerpiercer,Indigo Flowerpiercer,Diglossa indigotica,indflo1,Chocó
+Chestnut-bellied Flowerpiercer,Chestnut-bellied Flowerpiercer,Diglossa gloriosissima,chbflo1,Chocó
+Chestnut Wood-Quail,Chestnut Wood-Quail,Odontophorus hyperythrus,chwqua1,Northern Central Andes
+Black-thighed Puffleg,Black-thighed Puffleg,Eriocnemis derbyi,bltpuf1,Northern Central Andes
+Rusty-faced Parrot,Rusty-faced Parrot,Hapalopsittaca amazonina,rufpar2,Northern Central Andes
+Indigo-winged Parrot,Fuertes's Parrot,Hapalopsittaca fuertesi,inwpar1,Northern Central Andes
+Giant Antpitta,Giant Antpitta,Grallaria gigantea,giaant1,Northern Central Andes
+Bicolored Antpitta,Bicolored Antpitta,Grallaria rufocinerea,bicant3,Northern Central Andes
+Brown-banded Antpitta,Brown-banded Antpitta,Grallaria milleri,brbant1,Northern Central Andes
+Crescent-faced Antpitta,Crescent-faced Antpitta,Grallaricula lineifrons,crfant1,Northern Central Andes
+White-rimmed Brushfinch,White-rimmed Brushfinch,Atlapetes leucopis,wrbfin1,Northern Central Andes
+Ecuadorian Piedtail,Ecuadorian Piedtail,Phlogophilus hemileucurus,ecupie1,Ecuador-Peru East Andes
+Rufous-vented Whitetip,Rufous-vented Whitetip,Urosticte ruficrissa,ruvwhi1,Ecuador-Peru East Andes
+Pink-throated Brilliant,Pink-throated Brilliant,Heliodoxa gularis,pitbri1,Ecuador-Peru East Andes
+Napo Sabrewing,Napo Sabrewing,Campylopterus villaviscensio,napsab1,Ecuador-Peru East Andes
+Cinnamon Screech-Owl,Cinnamon Screech-Owl,Megascops petersoni,cinsco1,Ecuador-Peru East Andes
+Coppery-chested Jacamar,Coppery-chested Jacamar,Galbula pastazae,cocjac2,Ecuador-Peru East Andes
+Speckle-chested Piculet,Speckle-chested Piculet,Picumnus steindachneri,spcpic1,Ecuador-Peru East Andes
+White-necked Parakeet,White-breasted Parakeet,Pyrrhura albipectus,whnpar1,Ecuador-Peru East Andes
+Bicolored Antvireo,Bicolored Antvireo,Dysithamnus occidentalis,bicant4,Ecuador-Peru East Andes
+Peruvian Antpitta,Peruvian Antpitta,Grallaricula peruviana,perant1,Ecuador-Peru East Andes
+Equatorial Graytail,Equatorial Greytail,Xenerpestes singularis,equgra1,Ecuador-Peru East Andes
+Yellow-headed Manakin,Yellow-headed Manakin,Chloropipo flavicapilla,yehman2,Ecuador-Peru East Andes
+Black-chested Fruiteater,Black-chested Fruiteater,Pipreola lubomirskii,blcfru1,Ecuador-Peru East Andes
+Masked Fruiteater,Masked Fruiteater,Pipreola pulchra,masfru1,Ecuador-Peru East Andes
+Ecuadorian Tyrannulet,Ecuadorian Tyrannulet,Phylloscartes gualaquizae,ecutyr1,Ecuador-Peru East Andes
+Red-billed Tyrannulet,Red-billed Tyrannulet,Zimmerius cinereicapilla,rebtyr2,Ecuador-Peru East Andes
+Green-throated Tanager,Straw-backed Tanager,Stilpnia argyrofenges,gnttan1,Ecuador-Peru East Andes
+Pale-browed Tinamou,Pale-browed Tinamou,Crypturellus transfasciatus,pabtin1,Tumbesian region
+White-winged Guan,White-winged Guan,Penelope albipennis,whwgua1,Tumbesian region
+Rufous-headed Chachalaca,Rufous-headed Chachalaca,Ortalis erythroptera,ruhcha1,Tumbesian region
+Ochre-bellied Dove,Ochre-bellied Dove,Leptotila ochraceiventris,ocbdov1,Tumbesian region
+Ecuadorian Ground Dove,Ecuadorian Ground Dove,Columbina buckleyi,ecgdov1,Tumbesian region
+Scrub Nightjar,Anthony's Nightjar,Nyctidromus anthonyi,scrnig1,Tumbesian region
+Short-tailed Woodstar,Short-tailed Woodstar,Myrmia micrura,shtwoo1,Tumbesian region
+Esmeraldas Woodstar,Esmeraldas Woodstar,Chaetocercus berlepschi,esmwoo2,Tumbesian region
+Tumbes Hummingbird,Tumbes Hummingbird,Thaumasius baeri,tumhum1,Tumbesian region
+Gray-backed Hawk,Grey-backed Hawk,Pseudastur occidentalis,gybhaw2,Tumbesian region
+Ecuadorian Piculet,Ecuadorian Piculet,Picumnus sclateri,ecupic1,Tumbesian region
+Gray-cheeked Parakeet,Grey-cheeked Parakeet,Brotogeris pyrrhoptera,gycpar1,Tumbesian region
+Pacific Parrotlet,Pacific Parrotlet,Forpus coelestis,pacpar2,Tumbesian region
+El Oro Parakeet,El Oro Parakeet,Pyrrhura orcesi,elopar1,Tumbesian region
+Red-masked Parakeet,Red-masked Parakeet,Psittacara erythrogenys,rempar,Tumbesian region
+Chapman's Antshrike,Chapman's Antshrike,Thamnophilus zarumae,chaant1,Tumbesian region
+Collared Antshrike,Collared Antshrike,Thamnophilus bernardi,colant1,Tumbesian region
+Gray-headed Antbird,Grey-headed Antbird,Ampelornis griseiceps,gyhant1,Tumbesian region
+Elegant Crescentchest,Elegant Crescentchest,Melanopareia elegans,elecre1,Tumbesian region
+Watkins's Antpitta,Watkins's Antpitta,Grallaria watkinsi,watant1,Tumbesian region
+Ecuadorian Tapaculo,El Oro Tapaculo,Scytalopus robbinsi,ecutap1,Tumbesian region
+Coastal Miner,Coastal Miner,Geositta peruviana,coamin1,Tumbesian region
+Surf Cinclodes,Peruvian Seaside Cinclodes,Cinclodes taczanowskii,surcin1,Tumbesian region
+Rufous-necked Foliage-gleaner,Rufous-necked Foliage-gleaner,Syndactyla ruficollis,rnfgle1,Tumbesian region
+Henna-hooded Foliage-gleaner,Henna-hooded Foliage-gleaner,Clibanornis erythrocephalus,hhfgle1,Tumbesian region
+Blackish-headed Spinetail,Blackish-headed Spinetail,Synallaxis tithys,blhspi1,Tumbesian region
+Necklaced Spinetail,Necklaced Spinetail,Synallaxis stictothorax,necspi1,Tumbesian region
+Peruvian Plantcutter,Peruvian Plantcutter,Phytotoma raimondii,perpla1,Tumbesian region
+Slaty Becard,Slaty Becard,Pachyramphus spodiurus,slabec1,Tumbesian region
+Pacific Elaenia,Pacific Elaenia,Myiopagis subplacens,pacela1,Tumbesian region
+Gray-and-white Tyrannulet,Grey-and-white Tyrannulet,Pseudelaenia leucospodia,gawtyr2,Tumbesian region
+Piura Chat-Tyrant,Piura Chat-Tyrant,Ochthoeca piurae,pictyr1,Tumbesian region
+Tumbes Chat-Tyrant,Tumbes Tyrant,Ochthoeca salvini,tumtyr2,Tumbesian region
+Gray-breasted Flycatcher,Grey-breasted Flycatcher,Lathrotriccus griseipectus,gybfly1,Tumbesian region
+Baird's Flycatcher,Baird's Flycatcher,Myiodynastes bairdii,baifly1,Tumbesian region
+Rufous Flycatcher,Rufous Flycatcher,Myiarchus semirufus,ruffly1,Tumbesian region
+Sooty-crowned Flycatcher,Sooty-crowned Flycatcher,Myiarchus phaeocephalus,socfly2,Tumbesian region
+White-tailed Jay,White-tailed Jay,Cyanocorax mystacalis,whtjay2,Tumbesian region
+Superciliated Wren,Superciliated Wren,Cantorchilus superciliaris,supwre1,Tumbesian region
+Ecuadorian Thrush,Ecuadorian Thrush,Turdus maculirostris,ecuthr1,Tumbesian region
+Plumbeous-backed Thrush,Plumbeous-backed Thrush,Turdus reevei,plbthr2,Tumbesian region
+Saffron Siskin,Saffron Siskin,Spinus siemiradzkii,safsis1,Tumbesian region
+Tumbes Sparrow,Tumbes Sparrow,Rhynchospiza stolzmanni,tumspa1,Tumbesian region
+Black-capped Sparrow,Black-capped Sparrow,Arremon abeillei,blcspa2,Tumbesian region
+White-headed Brushfinch,White-headed Brushfinch,Atlapetes albiceps,whbfin1,Tumbesian region
+Pale-headed Brushfinch,Pale-headed Brushfinch,Atlapetes pallidiceps,phbfin1,Tumbesian region
+Bay-crowned Brushfinch,Bay-crowned Brushfinch,Atlapetes seebohmi,bcbfin1,Tumbesian region
+White-edged Oriole,White-edged Oriole,Icterus graceannae,wheori1,Tumbesian region
+Gray-and-gold Warbler,Grey-and-gold Warbler,Myiothlypis fraseri,gagwar2,Tumbesian region
+Three-banded Warbler,Three-banded Warbler,Basileuterus trifasciatus,thbwar2,Tumbesian region
+Black-cowled Saltator,Black-cowled Saltator,Saltator nigriceps,blcsal1,Tumbesian region
+Crimson-breasted Finch,Crimson-breasted Finch,Rhodospingus cruentus,crbfin1,Tumbesian region
+Drab Seedeater,Drab Seedeater,Sporophila simplex,drasee1,Tumbesian region
+Cinereous Finch,Cinereous Finch,Piezorina cinerea,cinfin1,Tumbesian region
+Sulphur-throated Finch,Sulphur-throated Finch,Sicalis taczanowskii,sutfin1,Tumbesian region
+Royal Sunangel,Royal Sunangel,Heliangelus regalis,roysun1,Andean ridge-top forests
+Long-whiskered Owlet,Long-whiskered Owlet,Xenoglaux loweryi,lowowl1,Andean ridge-top forests
+Ash-throated Antwren,Ash-throated Antwren,Herpsilochmus parkeri,astant1,Andean ridge-top forests
+Ochre-fronted Antpitta,Ochre-fronted Antpitta,Grallaricula ochraceifrons,ocfant1,Andean ridge-top forests
+Cinnamon-breasted Tody-Tyrant,Cinnamon-breasted Tody-Tyrant,Hemitriccus cinnamomeipectus,cbttyr1,Andean ridge-top forests
+Bar-winged Wood-Wren,Bar-winged Wood-Wren,Henicorhina leucoptera,bwwwre1,Andean ridge-top forests
+Orange-throated Tanager,Orange-throated Tanager,Wetmorethraupis sterrhopteron,orttan1,Andean ridge-top forests
+White-winged Guan,White-winged Guan,Penelope albipennis,whwgua1,Peru endemics
+Sira Curassow,Sira Curassow,Pauxi koepckeae,horcur2,Peru endemics
+Junin Grebe,Junin Grebe,Podiceps taczanowskii,jungre1,Peru endemics
+Peruvian Pigeon,Maranon Pigeon,Patagioenas oenops,perpig2,Peru endemics
+Koepcke's Hermit,Koepcke's Hermit,Phaethornis koepckeae,koeher1,Peru endemics
+Peruvian Piedtail,Peruvian Piedtail,Phlogophilus harterti,perpie1,Peru endemics
+Bronze-tailed Comet,Bronze-tailed Comet,Polyonymus caroli,brtcom1,Peru endemics
+Gray-bellied Comet,Grey-bellied Comet,Taphrolesbia griseiventris,gybcom1,Peru endemics
+Black-breasted Hillstar,Black-breasted Hillstar,Oreotrochilus melanogaster,blbhil1,Peru endemics
+Bearded Mountaineer,Bearded Mountaineer,Oreonympha nobilis,beamou1,Peru endemics
+Coppery Metaltail,Coppery Metaltail,Metallura theresiae,copmet1,Peru endemics
+Fire-throated Metaltail,Fiery-throated Metaltail,Metallura eupogon,fitmet1,Peru endemics
+Black Metaltail,Black Metaltail,Metallura phoebe,blamet1,Peru endemics
+Marvelous Spatuletail,Marvelous Spatuletail,Loddigesia mirabilis,marspa1,Peru endemics
+White-tufted Sunbeam,White-tufted Sunbeam,Aglaeactis castelnaudii,whtsun1,Peru endemics
+Purple-backed Sunbeam,Purple-backed Sunbeam,Aglaeactis aliciae,pubsun1,Peru endemics
+Rufous-webbed Brilliant,Rufous-webbed Brilliant,Heliodoxa branickii,ruwbri1,Peru endemics
+Spot-throated Hummingbird,Spot-throated Hummingbird,Thaumasius taczanowskii,spthum2,Peru endemics
+Green-and-white Hummingbird,Green-and-white Hummingbird,Elliotomyia viridicauda,gawhum1,Peru endemics
+Long-whiskered Owlet,Long-whiskered Owlet,Xenoglaux loweryi,lowowl1,Peru endemics
+Scarlet-banded Barbet,Scarlet-banded Barbet,Capito wallacei,scbbar2,Peru endemics
+Yellow-browed Toucanet,Yellow-browed Toucanet,Aulacorhynchus huallagae,yebtou1,Peru endemics
+Speckle-chested Piculet,Speckle-chested Piculet,Picumnus steindachneri,spcpic1,Peru endemics
+Black-necked Woodpecker,Black-necked Woodpecker,Colaptes atricollis,blnwoo1,Peru endemics
+Yellow-faced Parrotlet,Yellow-faced Parrotlet,Forpus xanthops,yefpar2,Peru endemics
+Creamy-bellied Antwren,Creamy-bellied Antwren,Herpsilochmus motacilloides,crbant1,Peru endemics
+Ash-throated Antwren,Ash-throated Antwren,Herpsilochmus parkeri,astant1,Peru endemics
+Allpahuayo Antbird,Allpahuayo Antbird,Percnostola arenarum,allant1,Peru endemics
+Cordillera Azul Antbird,Cordillera Azul Antbird,Myrmoderus eowilsoni,whiant1,Peru endemics
+White-masked Antbird,White-masked Antbird,Pithys castaneus,whmant2,Peru endemics
+Pale-billed Antpitta,Pale-billed Antpitta,Grallaria carrikeri,pabant1,Peru endemics
+Rusty-tinged Antpitta,Rusty-tinged Antpitta,Grallaria przewalskii,rutant5,Peru endemics
+Bay Antpitta,Bay Antpitta,Grallaria capitalis,bayant1,Peru endemics
+Red-and-white Antpitta,Red-and-white Antpitta,Grallaria erythroleuca,rawant1,Peru endemics
+Chestnut Antpitta,Chestnut Antpitta,Grallaria blakei,cheant2,Peru endemics
+Urubamba Antpitta,Urubamba Antpitta,Grallaria occabambae,rufant10,Peru endemics
+Cajamarca Antpitta,Cajamarca Antpitta,Grallaria cajamarcae,rufant8,Peru endemics
+Chachapoyas Antpitta,Chachapoyas Antpitta,Grallaria gravesi,chaant5,Peru endemics
+Panao Antpitta,Panao Antpitta,Grallaria oneilli,panant1,Peru endemics
+Junin Antpitta,Junin Antpitta,Grallaria obscura,rufant9,Peru endemics
+Oxapampa Antpitta,Oxapampa Antpitta,Grallaria centralis,oxaant1,Peru endemics
+Ayacucho Antpitta,Ayacucho Antpitta,Grallaria ayacuchensis,ayaant1,Peru endemics
+Ochre-fronted Antpitta,Ochre-fronted Antpitta,Grallaricula ochraceifrons,ocfant1,Peru endemics
+Ancash Tapaculo,Ancash Tapaculo,Scytalopus affinis,anctap1,Peru endemics
+White-winged Tapaculo,White-winged Tapaculo,Scytalopus krabbei,whwtap1,Peru endemics
+Vilcabamba Tapaculo,Vilcabamba Tapaculo,Scytalopus urubambae,viltap1,Peru endemics
+Ampay Tapaculo,Ampay Tapaculo,Scytalopus whitneyi,amptap1,Peru endemics
+Jalca Tapaculo,Jalca Tapaculo,Scytalopus frankeae,miltap1,Peru endemics
+Neblina Tapaculo,Neblina Tapaculo,Scytalopus altirostris,nebtap1,Peru endemics
+Rufous-vented Tapaculo,Rufous-vented Tapaculo,Scytalopus femoralis,ruvtap1,Peru endemics
+Utcubamba Tapaculo,Utcubamba Tapaculo,Scytalopus intermedius,blatap2,Peru endemics
+Large-footed Tapaculo,Large-footed Tapaculo,Scytalopus macropus,laftap1,Peru endemics
+Junin Tapaculo,Junin Tapaculo,Scytalopus gettyae,juntap1,Peru endemics
+Unicolored Tapaculo,Unicolored Tapaculo,Scytalopus unicolor,unitap1,Peru endemics
+Tschudi's Tapaculo,Tschudi's Tapaculo,Scytalopus acutirostris,tsctap1,Peru endemics
+Coastal Miner,Coastal Miner,Geositta peruviana,coamin1,Peru endemics
+Thick-billed Miner,Thick-billed Miner,Geositta crassirostris,thbmin1,Peru endemics
+Dark-winged Miner,Dark-winged Miner,Geositta saxicolina,dawmin1,Peru endemics
+Striated Earthcreeper,Striated Earthcreeper,Geocerthia serrana,strear1,Peru endemics
+White-bellied Cinclodes,White-bellied Cinclodes,Cinclodes palliatus,whbcin1,Peru endemics
+Surf Cinclodes,Surf Cinclodes,Cinclodes taczanowskii,surcin1,Peru endemics
+Rusty-crowned Tit-Spinetail,Rusty-crowned Tit-Spinetail,Leptasthenura pileata,rctspi1,Peru endemics
+White-browed Tit-Spinetail,White-browed Tit-Spinetail,Leptasthenura xenothorax,wbtspi1,Peru endemics
+Chestnut-backed Thornbird,Chestnut-backed Thornbird,Phacellodomus dorsalis,chbtho1,Peru endemics
+Junin Canastero,Junin Canastero,Asthenes virgata,juncan1,Peru endemics
+Ayacucho Thistletail,Ayacucho Thistletail,Asthenes ayacuchensis,vilthi3,Peru endemics
+Vilcabamba Thistletail,Vilcabamba Thistletail,Asthenes vilcabambae,vilthi2,Peru endemics
+Rusty-fronted Canastero,Rusty-fronted Canastero,Asthenes ottonis,rufcan1,Peru endemics
+Eye-ringed Thistletail,Eye-ringed Thistletail,Asthenes palpebralis,eyrthi1,Peru endemics
+Russet-mantled Softtail,Russet-mantled Softtail,Cranioleuca berlepschi,rumsof1,Peru endemics
+Marcapata Spinetail,Marcapata Spinetail,Cranioleuca marcapatae,marspi2,Peru endemics
+Vilcabamba Spinetail,Vilcabamba Spinetail,Cranioleuca weskei,marspi1,Peru endemics
+Creamy-crested Spinetail,Creamy-crested Spinetail,Cranioleuca albicapilla,crcspi1,Peru endemics
+Cactus Canastero,Cactus Canastero,Pseudasthenes cactorum,caccan1,Peru endemics
+Great Spinetail,Great Spinetail,Synallaxis hypochondriaca,grespi2,Peru endemics
+Chinchipe Spinetail,Chinchipe Spinetail,Synallaxis chinchipensis,necspi3,Peru endemics
+Russet-bellied Spinetail,Russet-bellied Spinetail,Synallaxis zimmeri,rubspi3,Peru endemics
+Apurimac Spinetail,Apurimac Spinetail,Synallaxis courseni,apuspi1,Peru endemics
+Cerulean-capped Manakin,Cerulean-capped Manakin,Lepidothrix coeruleocapilla,cecman1,Peru endemics
+Painted Manakin,Painted Manakin,Machaeropterus eckelberryi,paiman1,Peru endemics
+Masked Fruiteater,Masked Fruiteater,Pipreola pulchra,masfru1,Peru endemics
+White-cheeked Cotinga,White-cheeked Cotinga,Zaratornis stresemanni,whccot1,Peru endemics
+Peruvian Plantcutter,Peruvian Plantcutter,Phytotoma raimondii,perpla1,Peru endemics
+Bay-vented Cotinga,Bay-vented Cotinga,Doliornis sclateri,bavcot1,Peru endemics
+Inca Flycatcher,Inca Flycatcher,Leptopogon taczanowskii,incfly1,Peru endemics
+Johnson's Tody-Flycatcher,Lulu's Tody-Flycatcher,Poecilotriccus luluae,johtot1,Peru endemics
+Black-backed Tody-Flycatcher,Black-backed Tody-Flycatcher,Poecilotriccus pulchellus,bkbtof1,Peru endemics
+Mishana Tyrannulet,Mishana Tyrannulet,Zimmerius villarejoi,mistyr1,Peru endemics
+Unstreaked Tit-Tyrant,Unstreaked Tit-Tyrant,Uromyias agraphia,unstit1,Peru endemics
+Rufous Flycatcher,Rufous Flycatcher,Myiarchus semirufus,ruffly1,Peru endemics
+Piura Chat-Tyrant,Piura Chat-Tyrant,Ochthoeca piurae,pictyr1,Peru endemics
+Inca Wren,Inca Wren,Pheugopedius eisenmanni,incwre1,Peru endemics
+Peruvian Wren,Peruvian Wren,Cinnycerthia peruana,perwre1,Peru endemics
+Iquitos Gnatcatcher,Iquitos Gnatcatcher,Polioptila clementsi,iqugna1,Peru endemics
+Rufous-eared Brushfinch,Rufous-eared Brushfinch,Atlapetes rufigenis,rebfin1,Peru endemics
+Rusty-bellied Brushfinch,Rusty-bellied Brushfinch,Atlapetes nationi,rbbfin1,Peru endemics
+Apurimac Brushfinch,Apurimac Brushfinch,Atlapetes forbesi,apubrf1,Peru endemics
+Black-spectacled Brushfinch,Black-spectacled Brushfinch,Atlapetes melanopsis,bksbrf1,Peru endemics
+Vilcabamba Brushfinch,Vilcabamba Brushfinch,Atlapetes terborghi,vilbrf1,Peru endemics
+Cuzco Brushfinch,Cuzco Brushfinch,Atlapetes canigenis,cuzbrf1,Peru endemics
+Selva Cacique,Selva Cacique,Cacicus koepckeae,selcac1,Peru endemics
+Black-bellied Tanager,Huallaga Tanager,Ramphocelus melanogaster,bkbtan1,Peru endemics
+Cinereous Finch,Cinereous Finch,Piezorina cinerea,cinfin1,Peru endemics
+Black-billed Cnemoscopus,Black-billed Cnemoscopus, Cnemoscopus chrysogaster,gyhbut3,Peru endemics
+Rufous-browed Hemispingus,Rufous-browed Hemispingus,Poospiza rufosuperciliaris,rubhem1,Peru endemics
+Rufous-breasted Warbling Finch,Rufous-breasted Warbling Finch,Poospiza rubecula,rbwfin1,Peru endemics
+Chestnut-breasted Mountain Finch,Chestnut-breasted Mountain Finch,Poospizopsis caesar,cbmfin1,Peru endemics
+Parodi's Hemispingus,Parodi's Hemispingus,Kleinothraupis parodii,parhem1,Peru endemics
+Brown-flanked Tanager,Brown-flanked Tanager,Thlypopsis pectoralis,brftan1,Peru endemics
+Plain-tailed Warbling Finch,Plain-tailed Warbling Finch,Microspingus alticola,ptwfin1,Peru endemics
+Pardusco,Pardusco,Nephelornis oneilli,pardus2,Peru endemics
+Great Inca-Finch,Great Inca-Finch,Incaspiza pulchra,grifin1,Peru endemics
+Rufous-backed Inca-Finch,Rufous-backed Inca-Finch,Incaspiza personata,rbifin1,Peru endemics
+Gray-winged Inca-Finch,Grey-winged Inca-Finch,Incaspiza ortizi,gywinf1,Peru endemics
+Buff-bridled Inca-Finch,Buff-bridled Inca-Finch,Incaspiza laeta,bbifin1,Peru endemics
+Little Inca-Finch,Little Inca-Finch,Incaspiza watkinsi,liifin1,Peru endemics
+Yellow-scarfed Tanager,Yellow-scarfed Tanager,Iridosornis reinhardti,yestan1,Peru endemics
+Streak-crowned Mountain Tanager,Streak-crowned Mountain Tanager,Dubusia stictocephala,bubmot1,Peru endemics
+Golden-backed Mountain Tanager,Golden-backed Mountain Tanager,Cnemathraupis aureodorsalis,gbmtan1,Peru endemics
+Sira Tanager,Sira Tanager,Stilpnia phillipsi,sirtan1,Peru endemics
+Pale-tailed Canastero,Pale-tailed Canastero,Asthenes huancavelicae,patcan1,Peru endemics
+Atuen Antpitta,Atuen Antpitta,Grallaria atuensis,tawant4,Peru endemics
+Sira Barbet,Sira Barbet,Capito fitzpatricki,sirbat1,Peru endemics
+Marañon Gnatcatcher,Marañon Gnatcatcher,Polioptila maior,trogna3,Peru endemics
+Marañon Antshrike,Marañon Antshrike,Thamnophilus shumbae,colant3,Peru endemics
+Cauca Guan,Cauca Guan,Penelope perspicax,caugua1,Colombia endemics
+Chestnut-winged Chachalaca,Chestnut-winged Chachalaca,Ortalis garrula,chwcha1,Colombia endemics
+Colombian Chachalaca,Colombian Chachalaca,Ortalis columbiana,colcha1,Colombia endemics
+Blue-billed Curassow,Blue-billed Curassow,Crax alberti,bubcur1,Colombia endemics
+Chestnut Wood-Quail,Chestnut Wood-Quail,Odontophorus hyperythrus,chwqua1,Colombia endemics
+Gorgeted Wood-Quail,Gorgeted Wood-Quail,Odontophorus strophium,gowqua1,Colombia endemics
+Bogota Rail,Bogota Rail,Rallus semiplumbeus,bograi1,Colombia endemics
+Tolima Dove,Tolima Dove,Leptotila conoveri,toldov1,Colombia endemics
+Santa Marta Screech-Owl,Santa Marta Screech-Owl,Megascops gilesi,samsco1,Colombia endemics
+Santa Marta Blossomcrown,Santa Marta Blossomcrown,Anthocephala floriceps,samblo1,Colombia endemics
+Tolima Blossomcrown,Tolima Blossomcrown,Anthocephala berlepschi,tolblo1,Colombia endemics
+Buffy Helmetcrest,Buffy Helmetcrest,Oxypogon stuebelii,bufhel1,Colombia endemics
+Blue-bearded Helmetcrest,Blue-bearded Helmetcrest,Oxypogon cyanolaemus,bubhel1,Colombia endemics
+Green-bearded Helmetcrest,Green-bearded Helmetcrest,Oxypogon guerinii,gnbhel1,Colombia endemics
+Black-backed Thornbill,Black-backed Thornbill,Ramphomicron dorsale,blbtho1,Colombia endemics
+Colorful Puffleg,Colorful Puffleg,Eriocnemis mirabilis,colpuf2,Colombia endemics
+Black Inca,Black Inca,Coeligena prunellei,blainc1,Colombia endemics
+White-tailed Starfrontlet,White-tailed Starfrontlet,Coeligena phalerata,whtsta1,Colombia endemics
+Gorgeted Puffleg,Gorgeted Puffleg,Eriocnemis isabellae,gorpuf1,Colombia endemics
+Santa Marta Woodstar,Santa Marta Woodstar,Chaetocercus astreans,samwoo2,Colombia endemics
+Chiribiquete Emerald,Chiribiquete Emerald,Chlorostilbon olivaresi,chieme1,Colombia endemics
+Santa Marta Sabrewing,Santa Marta Sabrewing,Campylopterus phainopeplus,samsab1,Colombia endemics
+Indigo-capped Hummingbird,Indigo-capped Hummingbird,Saucerottia cyanifrons,inchum1,Colombia endemics
+Sapphire-bellied Hummingbird,Sapphire-bellied Hummingbird,Chrysuronia lilliae,sabhum1,Colombia endemics
+Chestnut-bellied Hummingbird,Chestnut-bellied Hummingbird,Saucerottia castaneiventris,chbhum1,Colombia endemics
+Golden-bellied Starfrontlet,Golden-bellied Starfrontlet,Coeligena bonapartei,gobsta1,Colombia endemics
+Dusky Starfrontlet,Dusky Starfrontlet,Coeligena orina,dussta1,Colombia endemics
+Sooty-capped Puffbird,Sooty-capped Puffbird,Bucco noanamae,socpuf1,Colombia endemics
+White-mantled Barbet,White-mantled Barbet,Capito hypoleucus,whmbar1,Colombia endemics
+Grayish Piculet,Greyish Piculet,Picumnus granadensis,grapic1,Colombia endemics
+Beautiful Woodpecker,Beautiful Woodpecker,Melanerpes pulcher,beawoo2,Colombia endemics
+Indigo-winged Parrot,Fuertes's Parrot,Hapalopsittaca fuertesi,inwpar1,Colombia endemics
+Yellow-eared Parrot,Yellow-eared Parrot,Ognorhynchus icterotis,yeepar1,Colombia endemics
+Santa Marta Parakeet,Santa Marta Parakeet,Pyrrhura viridicata,sampar1,Colombia endemics
+Brown-breasted Parakeet,Flame-winged Parakeet,Pyrrhura calliptera,brbpar2,Colombia endemics
+Rufous-fronted Parakeet,Rufous-fronted Parakeet,Bolborhynchus ferrugineifrons,rufpar1,Colombia endemics
+Turquoise-winged Parrotlet,Turquoise-winged Parrotlet,Forpus spengeli,buwpar1,Colombia endemics
+Santa Marta Antbird,Santa Marta Antbird,Drymophila hellmayri,samant2,Colombia endemics
+East Andean Antbird,East Andean Antbird,Drymophila caudata,lotant1,Colombia endemics
+Parker's Antbird,Parker's Antbird,Cercomacroides parkeri,parant2,Colombia endemics
+Brown-banded Antpitta,Brown-banded Antpitta,Grallaria milleri,brbant1,Colombia endemics
+Santa Marta Antpitta,Santa Marta Antpitta,Grallaria bangsi,samant1,Colombia endemics
+Cundinamarca Antpitta,Cundinamarca Antpitta,Grallaria kaestneri,cunant1,Colombia endemics
+Urrao Antpitta,Urrao Antpitta,Grallaria urraoensis,antant1,Colombia endemics
+Boyaca Antpitta,Boyaca Antpitta,Grallaria alticola,tawant2,Colombia endemics
+Paramillo Tapaculo,Paramillo Tapaculo,Scytalopus canus,partap1,Colombia endemics
+Santa Marta Tapaculo,Santa Marta Tapaculo,Scytalopus sanctaemartae,samtap1,Colombia endemics
+Magdalena Tapaculo,Magdalena Tapaculo,Scytalopus rodriguezi,upmtap1,Colombia endemics
+Tatama Tapaculo,Tatama Tapaculo,Scytalopus alvarezlopezi,alptap1,Colombia endemics
+Stiles's Tapaculo,Stiles's Tapaculo,Scytalopus stilesi,stitap1,Colombia endemics
+Brown-rumped Tapaculo,Brown-rumped Tapaculo,Scytalopus latebricola,brrtap1,Colombia endemics
+Santa Marta Foliage-gleaner,Santa Marta Foliage-gleaner,Clibanornis rufipectus,samfog1,Colombia endemics
+Silvery-throated Spinetail,Silvery-throated Spinetail,Synallaxis subpudica,sitspi1,Colombia endemics
+Rusty-headed Spinetail,Rusty-headed Spinetail,Synallaxis fuscorufa,ruhspi1,Colombia endemics
+Streak-capped Spinetail,Streak-capped Spinetail,Cranioleuca hellmayri,stcspi1,Colombia endemics
+Antioquia Bristle-Tyrant,Antioquia Bristle-Tyrant,Pogonotriccus lanyoni,anbtyr1,Colombia endemics
+Santa Marta Bush-Tyrant,Santa Marta Bush-Tyrant,Myiotheretes pernix,smbtyr1,Colombia endemics
+Apical Flycatcher,Apical Flycatcher,Myiarchus apicalis,apifly1,Colombia endemics
+Chestnut-capped Piha,Chestnut-capped Piha,Lipaugus weberi,chcpih1,Colombia endemics
+Yellow-headed Manakin,Yellow-headed Manakin,Chloropipo flavicapilla,yehman2,Colombia endemics
+San Andres Vireo,San Andres Vireo,Vireo caribaeus,stavir1,Colombia endemics
+Santa Marta Wren,Santa Marta Wren,Troglodytes monticola,samwre1,Colombia endemics
+Apolinar's Wren,Apolinar's Wren,Cistothorus apolinari,apowre1,Colombia endemics
+Antioquia Wren,Antioquia Wren,Thryophilus sernai,antwre2,Colombia endemics
+Niceforo's Wren,Niceforo's Wren,Thryophilus nicefori,nicwre1,Colombia endemics
+Hermit Wood-Wren,Hermit Wood-Wren,Henicorhina anachoreta,gybwow3,Colombia endemics
+Munchique Wood-Wren,Munchique Wood-Wren,Henicorhina negreti,munwow1,Colombia endemics
+Black-and-gold Tanager,Black-and-gold Tanager,Bangsia melanochlamys,bagtan2,Colombia endemics
+Gold-ringed Tanager,Gold-ringed Tanager,Bangsia aureocincta,gortan1,Colombia endemics
+Black-cheeked Mountain Tanager,Santa Marta Mountain Tanager,Anisognathus melanogenys,bkcmot1,Colombia endemics
+Turquoise Dacnis,Turquoise Dacnis,Dacnis hartlaubi,turdac1,Colombia endemics
+Chestnut-bellied Flowerpiercer,Chestnut-bellied Flowerpiercer,Diglossa gloriosissima,chbflo1,Colombia endemics
+Multicolored Tanager,Multicolored Tanager,Chlorochrysa nitidissima,multan1,Colombia endemics
+Antioquia Brushfinch,Antioquia Brushfinch,Atlapetes blancae,antbrf1,Colombia endemics
+Sierra Nevada Brushfinch,Sierra Nevada Brushfinch,Arremon basilicus,sthbrf4,Colombia endemics
+Santa Marta Brushfinch,Santa Marta Brushfinch,Atlapetes melanocephalus,smbfin1,Colombia endemics
+Yellow-headed Brushfinch,Yellow-headed Brushfinch,Atlapetes flaviceps,yehbrf1,Colombia endemics
+Dusky-headed Brushfinch,Dusky-headed Brushfinch,Atlapetes fuscoolivaceus,dhbfin1,Colombia endemics
+Sooty Ant-Tanager,Sooty Ant-Tanager,Driophlox gutturalis,soatan1,Colombia endemics
+Crested Ant-Tanager,Crested Ant-Tanager,Driophlox cristata,cratan1,Colombia endemics
+Santa Marta Warbler,Santa Marta Warbler,Myiothlypis basilica,samwar1,Colombia endemics
+White-lored Warbler,White-lored Warbler,Myiothlypis conspicillata,whlwar1,Colombia endemics
+Yellow-crowned Whitestart,Yellow-crowned Whitestart,Myioborus flavivertex,yecred1,Colombia endemics
+Baudo Oropendola,Baudo Oropendola,Psarocolius cassini,bauoro2,Colombia endemics
+Mountain Grackle,Colombian Mountain Grackle,Macroagelaius subalaris,mougra1,Colombia endemics
+Red-bellied Grackle,Red-bellied Grackle,Hypopyrrhus pyrohypogaster,rebgra1,Colombia endemics
+Velvet-fronted Euphonia,Velvet-fronted Euphonia,Euphonia concinna,vefeup1,Colombia endemics
+Pale-browed Tinamou,Pale-browed Tinamou,Crypturellus transfasciatus,pabtin1,Ecuador semi-endemics
+Rufous-headed Chachalaca,Rufous-headed Chachalaca,Ortalis erythroptera,ruhcha1,Ecuador semi-endemics
+Dark-backed Wood-Quail,Dark-backed Wood-Quail,Odontophorus melanonotus,dbwqua1,Ecuador semi-endemics
+Ecuadorian Ground Dove,Ecuadorian Ground Dove,Columbina buckleyi,ecgdov1,Ecuador semi-endemics
+Ochre-bellied Dove,Ochre-bellied Dove,Leptotila ochraceiventris,ocbdov1,Ecuador semi-endemics
+Scrub Nightjar,Anthony's Nightjar,Nyctidromus anthonyi,scrnig1,Ecuador semi-endemics
+Hoary Puffleg,Hoary Puffleg,Haplophaedia lugens,hoapuf1,Ecuador semi-endemics
+Green-backed Hillstar,Green-backed Hillstar,Urochroa leucura,whthil3,Ecuador semi-endemics
+Ecuadorian Piedtail,Ecuadorian Piedtail,Phlogophilus hemileucurus,ecupie1,Ecuador semi-endemics
+Gorgeted Sunangel,Gorgeted Sunangel,Heliangelus strophianus,gorsun1,Ecuador semi-endemics
+Ecuadorian Hillstar,Ecuadorian Hillstar,Oreotrochilus chimborazo,ecuhil1,Ecuador semi-endemics
+Napo Sabrewing,Napo Sabrewing,Campylopterus villaviscensio,napsab1,Ecuador semi-endemics
+Gray-backed Hawk,Grey-backed Hawk,Pseudastur occidentalis,gybhaw2,Ecuador semi-endemics
+Ecuadorian Trogon,Ecuadorian Trogon,Trogon mesurus,bkttro2,Ecuador semi-endemics
+Coppery-chested Jacamar,Coppery-chested Jacamar,Galbula pastazae,cocjac2,Ecuador semi-endemics
+Plate-billed Mountain-Toucan,Plate-billed Mountain-Toucan,Andigena laminirostris,pbmtou1,Ecuador semi-endemics
+Orange-fronted Barbet,Orange-fronted Barbet,Capito squamatus,orfbar1,Ecuador semi-endemics
+Ecuadorian Piculet,Ecuadorian Piculet,Picumnus sclateri,ecupic1,Ecuador semi-endemics
+Guayaquil Woodpecker,Guayaquil Woodpecker,Campephilus gayaquilensis,guawoo2,Ecuador semi-endemics
+Gray-cheeked Parakeet,Grey-cheeked Parakeet,Brotogeris pyrrhoptera,gycpar1,Ecuador semi-endemics
+Red-faced Parrot,Red-faced Parrot,Hapalopsittaca pyrrhops,refpar2,Ecuador semi-endemics
+White-necked Parakeet,White-breasted Parakeet,Pyrrhura albipectus,whnpar1,Ecuador semi-endemics
+Red-masked Parakeet,Red-masked Parakeet,Psittacara erythrogenys,rempar,Ecuador semi-endemics
+Black-chested Fruiteater,Black-chested Fruiteater,Pipreola lubomirskii,blcfru1,Ecuador semi-endemics
+Cryptic Becard,Cryptic Becard,Pachyramphus salvini,bawbec6,Ecuador semi-endemics
+Ecuadorian Tyrannulet,Ecuadorian Tyrannulet,Phylloscartes gualaquizae,ecutyr1,Ecuador semi-endemics
+Cinnamon-breasted Tody-Tyrant,Cinnamon-breasted Tody-Tyrant,Hemitriccus cinnamomeipectus,cbttyr1,Ecuador semi-endemics
+Orange-banded Flycatcher,Orange-banded Flycatcher,Nephelomyias lintoni,orbfly1,Ecuador semi-endemics
+Choco Tyrannulet,Choco Tyrannulet,Zimmerius albigularis,chotyr1,Ecuador semi-endemics
+Coopmans's Elaenia,Coopmans's Elaenia,Elaenia brachyptera,cooela1,Ecuador semi-endemics
+Sooty-crowned Flycatcher,Sooty-crowned Flycatcher,Myiarchus phaeocephalus,socfly2,Ecuador semi-endemics
+Ochraceous Attila,Ochraceous Attila,Attila torridus,ochatt1,Ecuador semi-endemics
+Gray-breasted Flycatcher,Grey-breasted Flycatcher,Lathrotriccus griseipectus,gybfly1,Ecuador semi-endemics
+Cocha Antshrike,Cocha Antshrike,Thamnophilus praecox,cocant1,Ecuador semi-endemics
+Peruvian Antpitta,Peruvian Antpitta,Grallaricula peruviana,perant1,Ecuador semi-endemics
+Giant Antpitta,Giant Antpitta,Grallaria gigantea,giaant1,Ecuador semi-endemics
+Watkins's Antpitta,Watkins's Antpitta,Grallaria watkinsi,watant1,Ecuador semi-endemics
+Jocotoco Antpitta,Jocotoco Antpitta,Grallaria ridgelyi,jocant1,Ecuador semi-endemics
+Loja Tapaculo,Loja Tapaculo,Scytalopus androstictus,partap4,Ecuador semi-endemics
+Chusquea Tapaculo,Chusquea Tapaculo,Scytalopus parkeri,chutap2,Ecuador semi-endemics
+Stout-billed Cinclodes,Stout-billed Cinclodes,Cinclodes excelsior,stbcin1,Ecuador semi-endemics
+Mouse-colored Thistletail,Mouse-colored Thistletail,Asthenes griseomurina,mocthi1,Ecuador semi-endemics
+Equatorial Graytail,Equatorial Greytail,Xenerpestes singularis,equgra1,Ecuador semi-endemics
+Blackish-headed Spinetail,Blackish-headed Spinetail,Synallaxis tithys,blhspi1,Ecuador semi-endemics
+Turquoise Jay,Turquoise Jay,Cyanolyca turcosa,turjay1,Ecuador semi-endemics
+Plumbeous-backed Thrush,Plumbeous-backed Thrush,Turdus reevei,plbthr2,Ecuador semi-endemics
+Ecuadorian Thrush,Ecuadorian Thrush,Turdus maculirostris,ecuthr1,Ecuador semi-endemics
+Saffron Siskin,Saffron Siskin,Spinus siemiradzkii,safsis1,Ecuador semi-endemics
+White-rimmed Brushfinch,White-rimmed Brushfinch,Atlapetes leucopis,wrbfin1,Ecuador semi-endemics
+Gray-and-gold Warbler,Grey-and-gold Warbler,Myiothlypis fraseri,gagwar2,Ecuador semi-endemics
+Ecuadorian Seedeater,Ecuadorian Seedeater,Amaurospiza aequatorialis,blusee4,Ecuador semi-endemics
+Scarlet-breasted Dacnis,Scarlet-breasted Dacnis,Dacnis berlepschi,scbdac1,Ecuador semi-endemics
+Crimson-breasted Finch,Crimson-breasted Finch,Rhodospingus cruentus,crbfin1,Ecuador semi-endemics
+

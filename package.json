@@ -1,7 +1,7 @@
 {
   "name": "bio-endemics",
   "private": true,
-  "version": "0.1",
+  "version": "0.3",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -15,6 +15,7 @@
     "axios": "^1.4.0",
     "bootstrap": "^5.3.0",
     "bootstrap-vue": "npm:@ankurk91/bootstrap-vue@^3.0.2",
+    "idb-keyval": "^6.3.0",
     "jszip": "^3.2.2",
     "sass": "^1.63.6",
     "vite": "^4.3.9",

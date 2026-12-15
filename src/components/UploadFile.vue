@@ -1,5 +1,5 @@
 <template>
-  <b-modal id="modal-upload" title="Which bio endemic birds have you seen?" title-class="modal-title" size="lg" hide-footer hide-header-close no-close-on-backdrop>
+  <b-modal id="modal-upload" title="Which bio endemic birds have you seen?" title-class="modal-title" size="lg" hide-footer :hide-header-close="!hasData" :no-close-on-backdrop="!hasData">
     A bio endemic is a species only found in a precise bio-region. The species is not necessarily a national endemic, but it's specific to some area. 
     More information on <a href="http://datazone.birdlife.org/eba">BirdLife</a>.
     <h3>How does it work?</h3>
@@ -21,6 +21,9 @@
             role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
           </div>
         </div>
+        <b-button v-if="hasData" variant="outline-danger" size="sm" class="mt-3" @click="forgetData">
+          Forget my saved data
+        </b-button>
       </div>
     </div>
   </b-modal>
@@ -33,6 +36,9 @@ import axios from 'axios';
 import JSZip from 'jszip';
 import { eventBus } from "../main";
 import UserData from "./userdata.js"
+import { get, set, del } from 'idb-keyval';
+
+const STORAGE_KEY = 'ebird-user-data';
 
 export default {
   data() {
@@ -40,9 +46,29 @@ export default {
 	    showMyPg: false,
       userData : new UserData(),
       pgbar_width: '0%',
+      hasData: false,
     }
   },
   methods: {
+    setUserData(data, userName) {
+      this.userData = new UserData(data, userName);
+      this.hasData = true;
+      eventBus.$emit("userdata-changed", this.userData);
+    },
+    async saveData(data, userName) {
+      try {
+        await set(STORAGE_KEY, { data, userName, savedAt: Date.now() });
+        navigator.storage?.persist?.();   // asks the browser not to evict it when space is low
+      } catch (e) {
+        console.warn('Could not save data in the browser', e);
+      }
+    },
+    async forgetData() {
+      try { await del(STORAGE_KEY); } catch (e) { console.warn(e); }
+      this.hasData = false;
+      this.userData = new UserData();
+      eventBus.$emit("userdata-changed", this.userData);
+    },
     uploadFile(event) {
         let file = event.target.files[0];
         if (file.type == 'application/zip') {
@@ -100,9 +126,10 @@ export default {
               data[0]['Submission ID'], {headers}
           )
             .then((response) => response.json())
-            .then((json) => {
-              this.userData = new UserData(data, json['userDisplayName']);
-              eventBus.$emit("userdata-changed", this.userData);
+            .then(async (json) => {
+              const userName = json['userDisplayName'];
+              await this.saveData(data, userName);   // keep it in the browser for next time
+              this.setUserData(data, userName);
             });
 	        this.showMyPg = false;
           this.$bvModal.hide('modal-upload');
@@ -112,7 +139,7 @@ export default {
     },
 
   },
-  mounted: function () {   
+  mounted: async function () {   
     if ( window.location.search.substring(1).indexOf('me') !== -1 ){
       axios.get("/data/MyEBirdData.csv").then(response => {
           const fileContent = response.data;
@@ -123,6 +150,16 @@ export default {
         });      
     }
     else{
+      // Already uploaded in a previous visit? Reuse it, no need to ask again.
+      try {
+        const saved = await get(STORAGE_KEY);
+        if (saved && saved.data) {
+          this.setUserData(saved.data, saved.userName);
+          return;
+        }
+      } catch (e) {
+        console.warn('Could not read saved data', e);
+      }
       this.$bvModal.show('modal-upload');
     }
 
