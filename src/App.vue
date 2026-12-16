@@ -68,9 +68,12 @@ export default {
       countries: [
         { name: "Ecuador",   flag: "🇪🇨" },
         { name: "Venezuela", flag: "🇻🇪" },
+        { name: "Brazil",   flag: "" },
         { name: "Colombia",  flag: "🇨🇴" },
         { name: "Peru",      flag: "🇵🇪" },
         { name: "Bolivia",   flag: "🇧🇴" },
+        { name: "Paraguay",   flag: "" },
+        { name: "Uruguay",   flag: "" },
         { name: "Chile",     flag: "🇨🇱" },
         { name: "Argentina", flag: "🇦🇷" },
       ],

@@ -19,9 +19,45 @@
     },
     {
         "name": "Colombia endemics",
-        "url": "https://birdsofcolombia.com/pages/endemic-birds",
-        "description": "Birds endemics of Colombia",
+        "url": "https://revistas.ornitologiacolombiana.com/index.php/roc/article/view/580",
+        "description": "Birds endemics of Colombia. 87 species in the document. Added Boyaca Antpitta and Carriker Mountain Tanager, and removed Vireo approximans.",
         "countries": ["Colombia"]
+    },
+    {
+        "name": "Ecuador semi-endemics",
+        "url":"https://ceroecuador.wordpress.com/endemismo/",
+        "description": "The semi-endemics list is only for the species where endemismo is 'X' (mayoría de rango global solo Ecu)",
+        "countries": ["Ecuador"]
+    },
+    {
+        "name": "",
+        "url":"https://web.archive.org/web/20200716052130/http://datazone.birdlife.org:80/eba/factsheet/30",
+        "description": "",
+        "countries": ["Mexico"]
+    },
+    {
+        "name": "Tepuis",
+        "url":"https://web.archive.org/web/20240329043655/http://datazone.birdlife.org:80/eba/factsheet/31",
+        "description": "The tepuis (or table-mountains) are scattered throughout Bolívar and Amazonas states of southern Venezuela (south of the Orinoco river), penetrating as far as west-central Guyana and northern Brazil, although the main centre is the Gran Sabana in south-east Bolívar. They are the relics of a vast sandstone plateau, whose erosion (other than in the Gran Sabana area) cut right through to the ancient Guiana shield below. For the main part they are surrounded by lowland tropical forest which covers most of the states of Bolívar and Amazonas (this being one of the largest remaining tracts of tropical forest in the world), although in eastern Bolívar, on the Gran Sabana, they rise instead out of the surrounding savannas.",
+        "countries": ["Brazil", "Guyana", "Suriname", "Venezuela"]
+    },
+    {
+        "name": "Caripe-Paria region",
+        "url":"https://web.archive.org/web/20200716052230/http://datazone.birdlife.org/eba/factsheet/32",
+        "description": "The region comprises two disjunct mountain ranges in northern Venezuela, separated by the San Juan river: the coastal and low-lying mountains of the central and eastern Paria peninsula, and, further inland, the Cordillera de Caripe. Cerro Peonía lies at the western end of the Cordillera de Caripe, Cerro Turumiquire (the highest peak) in the middle, and Cerro Negro and Los Cumbres de San Bonifacio at the eastern end.",
+        "countries": ["Venezuela"]
+    },
+    {
+        "name": "Cordillera de la Costa Central",
+        "url":"https://web.archive.org/web/20200716050248/http://datazone.birdlife.org:80/eba/factsheet/33",
+        "description": "The Cordillera de la Costa Central extends from Carabobo state to Laguna de Tacarigua in Miranda state, along the north coast of Venezuela. In the west, the main cordillera terminates at the Yaracuy river. The EBA also embraces the parallel southern chain, the Cadena del Interior, as well as the Sierra de Aroa to the west of the Yaracuy around San Felipe (and north of the Cojedes headwaters that form the northern boundary of the Cordillera de Mérida, EBA 034), and also some of the isolated higher peaks in Lara and Falcón states (e.g. Cerro Cerrón and Sierra de San Luis).",
+        "countries": ["Venezuela"]
+    },
+    {
+        "name": "Cordillera de Mérida",
+        "url":"https://web.archive.org/web/20200721172154/http://datazone.birdlife.org:80/eba/factsheet/34",
+        "description": "The Cordillera de la Costa Central extends from Carabobo state to Laguna de Tacarigua in Miranda state, along the north coast of Venezuela. In the west, the main cordillera terminates at the Yaracuy river. The EBA also embraces the parallel southern chain, the Cadena del Interior, as well as the Sierra de Aroa to the west of the Yaracuy around San Felipe (and north of the Cojedes headwaters that form the northern boundary of the Cordillera de Mérida, EBA 034), and also some of the isolated higher peaks in Lara and Falcón states (e.g. Cerro Cerrón and Sierra de San Luis).",
+        "countries": ["Venezuela"]
     },
     {
         "name": "Caribbean Colombia and Venezuela",
@@ -174,15 +210,111 @@
         "countries": ["Peru", "Bolivia", "Argentina"]
     },
     {
+        "name": "Sierras Centrales of Argentina",
+        "url":"https://web.archive.org/web/20200716052800/http://datazone.birdlife.org:80/eba/factsheet/60",
+        "description": "The Sierras Centrales are a small group of mountain ranges located c.400 km east of the Andean chain in the provinces of Córdoba and San Luis of central Argentina, and are among a number of ranges, collectively named the Sierras Pampeanas, which are isolated from each other and from the Andes by dry lowlands.",
+        "countries": ["Argentina"]
+    },
+    {
+        "name": "Juan Fernández Islands",
+        "url":"https://web.archive.org/web/20220823140225/http://datazone.birdlife.org:80/eba/factsheet/61",
+        "description": "The Juan Fernández archipelago comprises three principal islands of volcanic origin, located some 680-800 km west of continental Chile.",
+        "countries": ["Chile"]
+    },
+    {
+        "name": "Central Chile",
+        "url":"https://web.archive.org/web/20231119051212/http://datazone.birdlife.org:80/eba/factsheet/62",
+        "description": "This EBA is centred on one of the few areas of the world that has a Mediterranean climate, characterized by modest annual precipitation (totalling less than 800 mm, of which 90% falls in winter), warm summers and cool winters when frosts are rare. The EBA follows the Pacific coast from Quebrada Paposa and Antofagasta provinces in Chile, south to around the Bío Bío river, and inland to the lower slopes of the Andes. The northern end of the EBA is formed by the southern boundary of the Atacama desert, where the climate is arid (annual rainfall less than 25 mm), and the southern end is the northern boundary of the Chilean temperate forests (EBA 061), where there is a marked increase in summer rainfall.",
+        "countries": ["Chile"]
+    },
+    {
+        "name": "Southern Patagonia",
+        "url":"https://web.archive.org/web/20210305142156/http://datazone.birdlife.org:80/eba/factsheet/63",
+        "description": "This large EBA at the southernmost tip of South America embraces the southern half of Santa Cruz province (Argentina), Isla Grande de Tierra del Fuego (split between Chile and Argentina), Isla de los Estados (Argentina), mainland Chile in Magallanes province just west of the Straits of Magellan, and the islands south of the Beagle Channel (Chile); it also incorporates the Falkland Islands.",
+        "countries": ["Argentina","Chile","Falklands"]
+    },
+    {
+        "name": "Amazon flooded forest ",
+        "url":"https://web.archive.org/web/20200930062145/http://datazone.birdlife.org:80/eba/factsheet/64",
+        "description": "",
+        "countries": ["Brazil"]
+    },
+    {
+        "name": "Fernando de Noronha ",
+        "url":"https://web.archive.org/web/20200716052810/http://datazone.birdlife.org:80/eba/factsheet/65",
+        "description": "",
+        "countries": ["Brazil"]
+    },
+    {
+        "name": "North-east Brazilian caatinga",
+        "url":"https://web.archive.org/web/20200716052815/http://datazone.birdlife.org:80/eba/factsheet/66",
+        "description": "",
+        "countries": ["Brazil"]
+    },
+    {
+        "name": "Atlantic slope of Alagoas and Pernambuco ",
+        "url":"https://web.archive.org/web/20200716052820/http://datazone.birdlife.org:80/eba/factsheet/67",
+        "description": "",
+        "countries": ["Brazil"]
+    },
+    {
+        "name": "Deciduous forest of Bahia ",
+        "url":"https://web.archive.org/web/20200716052826/http://datazone.birdlife.org:80/eba/factsheet/68",
+        "description": "",
+        "countries": ["Brazil"]
+    },
+    {
+        "name": "Deciduous forests of Minas Gerais and Goiás ",
+        "url":"https://web.archive.org/web/20200716050828/http://datazone.birdlife.org:80/eba/factsheet/69",
+        "description": "",
+        "countries": ["Brazil"]
+    },
+    {
+        "name": "Central Brazilian hills and tablelands ",
+        "url":"https://web.archive.org/web/20200716052835/http://datazone.birdlife.org:80/eba/factsheet/70",
+        "description": "",
+        "countries": ["Brazil"]
+    },
+    {
+        "name": "Atlantic forest lowlands",
+        "url":"https://web.archive.org/web/20230602111556/http://datazone.birdlife.org/eba/factsheet/71",
+        "description": "This EBA covers an extensive stretch of coastal eastern Brazil and also parts of north-east Argentina and eastern Paraguay. It spans more than 2,500 km of the Atlantic slope coastline from central Bahia state south through the states of Espírito Santo, Rio de Janeiro, São Paulo, Paraná and Santa Catarina to Rio Grande do Sul. The southern end of the EBA extends inland into Minas Gerais, São Paulo, Paraná and Santa Catarina, and into north-east Argentina and eastern Paraguay in Caaguazú, Alto Paraná, Caazapá, Itapúa and easternmost Canindeyú. The continental divide between the Atlantic forest and the more arid region of interior Brazil is higher in altitude in the Serra do Mantaquiera and Serra do Mar in the south-eastern part of the EBA. In the higher-altitude areas of these mountains and embraced within this EBA lie the Atlantic forest mountains (EBA 076).",
+        "countries": ["Argentina", "Brazil", "Paraguay"]
+    },
+    {
+        "name": "Atlantic forest mountains",
+        "url":"https://web.archive.org/web/20241219070602/https://datazone.birdlife.org/eba/factsheet/72",
+        "description": "This EBA encompasses the upper subtropical and montane areas of eastern Brazil, and extreme north-east Argentina. The EBA is centred on the upland areas of Serra da Mantiqueira (with its highest point at Pico Agulhas Negras, 2,787 m) and Serra do Mar of Minas Gerais, Rio de Janeiro and São Paulo states-but it also extends further to the north, south and west. In the north there are small and often isolated pockets of montane forest in Espírito Santo, eastern Minas Gerais (e.g. Serra do Caparaó) and in Serra do Ouricana in south-central Bahia. To the south the EBA extends into Paraná along the Serra Paranapiacaba and into Santa Catarina and Rio Grande do Sul along the Serra do Mar, Serra Geral and into the Serra do Sudeste of south-east Rio Grande do Sul. To the west the EBA reaches extreme north-east Argentina in Misiones state. Lying adjacent to this EBA are the south-east Brazilian Atlantic forest lowlands (EBA 075).",
+        "countries": ["Argentina", "Brazil"]
+    },
+    {
+        "name": "Argentine Mesopotamian grasslands",
+        "url":"https://web.archive.org/web/20250117010852/http://datazone.birdlife.org:80/eba/factsheet/73",
+        "description": "Mesopotamia is a low-lying region covering Misiones, Corrientes and Entre Ríos provinces of north-west Argentina. The EBA is restricted to the two southernmost provinces of Mesopotamia, covering much of Corrientes and eastern Entre Ríos, along the floodplains of the lower Uruguay river to where it enters the Río de la Plata in the Paraná delta. Also included in the EBA is western and south-east Uruguay and southern Rio Grande do Sul state in Brazil. The EBA probably also extends into extreme southern Paraguay as two of the restricted-range birds have been found recently during the breeding season (R. P. Clay in litt. 1997). The principal habitat is marshes and periodically inundated wet grassland, which are interspersed in a mosaic of other habitats, especially spiny woodland ('espinal'), gallery forest and large bodies of standing water ('esteros').",
+        "countries": ["Argentina", "Brazil", "Paraguay", "Uruguay"]
+    },
+    {
+        "name": "",
+        "url":"https://web.archive.org/web/20240329043641/http://datazone.birdlife.org:80/eba/factsheet/74",
+        "description": "",
+        "countries": ["Brazil", "Guyana"]
+    },
+    {
+        "name": "Bolivian and Argentine yungas",
+        "url":"https://web.archive.org/web/20240224130004/http://datazone.birdlife.org:80/eba/factsheet/75",
+        "description": "The yungas region essentially refers to the eastern slope of the Andes of extreme south-east Peru, Bolivia and Argentina. This particular EBA extends from Chuquisaca department of Bolivia, south through Tarija and the Argentine provinces of Jujuy, Salta, Tucumán, Catamarca and La Rioja. The altitude ranges from 800 m in the foothills up to 2,500 m, but sometimes reaches as high as 3,100 m",
+        "countries": ["Argentina", "Bolivia"]
+    },
+    {
+        "name": "Chilean temperate forests",
+        "url":"https://web.archive.org/web/20250120163639/https://datazone.birdlife.org/eba/factsheet/76",
+        "description": "This EBA embraces the temperate forest zone of southern South America, mainly in southern Chile but also in extreme western Argentina. The northern limits of these forests are at the Bío Bío river on the Pacific coast and further inland north along the Andes, the boundary marking the beginning of an extensive region characterized by a Mediterranean climate of hot, dry summers and wetter, mild winters (see EBA 060). In this EBA there is c.2,000 mm of rainfall annually and 40 days of rain during the summer in the central part at Puerto Montt (Stone 1992).",
+        "countries": ["Argentina", "Chile"]
+    },
+    {
         "name": "Central Andean páramo",
         "url":"https://web.archive.org/web/20240603191801/https://datazone.birdlife.org/eba/factsheet/77",
         "description": "The Central Andean páramo EBA includes all the mountains higher than c.2,000 m throughout the central Andean chain of Colombia, Ecuador and extreme northern Peru. In Colombia, the Central Andes have a main ridge-line at c.3,000 m with isolated peaks and massifs reaching greater elevations throughout the range. The EBA is split into a number of disjunct areas, namely Nevados del Ruiz, Quindío, Tolima, Huila, Cumbal and Chiles, and Volcán Puracé. In Ecuador, the volcanic mountains average continuously higher than in Colombia, and the Central Andean páramo, which follows the main eastern ridge of mountains, is also more continuous, becoming disjunct again in southern Ecuador and just across the border in northernmost Peru. In northern Peru, the EBA terminates at Cerro Chinguela in the upper Huancabamba drainage in Piura department. The Central Andean páramo is at higher altitudes and embraces habitats different from those of the Central Andes humid cloud forest (EBAs 042 and 046).",
         "countries": ["Colombia","Ecuador", "Peru"]
-    },
-    {
-        "name": "Ecuador semi-endemics",
-        "url":"https://ceroecuador.wordpress.com/endemismo/",
-        "description": "The semi-endemics list is only for the species where endemismo is 'X' (mayoría de rango global solo Ecu)",
-        "countries": ["Ecuador"]
-    }    
+    }
 ]

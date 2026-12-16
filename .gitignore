@@ -4,3 +4,4 @@ data/MyEBirdData.csv
 node_modules/
 dist/
 new_species*
+.ebird_key

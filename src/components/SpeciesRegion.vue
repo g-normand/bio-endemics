@@ -29,7 +29,7 @@
                   <b-icon icon="check-lg" />
                 </span>
               </div>
-              <div class="species-tile-name">{{ sp.english_name }}</div>
+              <div class="species-tile-name">{{ sp.cornell_name }}</div>
               <div class="species-tile-sci">{{ sp.scientific_name }}</div>
             </div>
           </div>
@@ -96,7 +96,8 @@
         </b-card-body>
       </b-card>
       <b-card fluid class="h-100 bg-light" v-if="!region.name">
-        Please select a region.<br /><br />
+        Please select a country and then a region.<br /><br />
+        Most of the regions are EBA from <a href="https://en.wikipedia.org/wiki/List_of_endemic_bird_areas_of_the_world" target="_blank">Bird Life</a>.<br />
         
         Illustrations: <a href="https://birdalbum.com/" target="_blank">Bird Album</a>  (<a href="https://github.com/alchaincyf/huashu-bird-sticker" target="_blank">ver github</a>), CC BY 4.0<br />
         There are 5 illustrations missing (Lilacine Amazon, Maranon Antshrike, Black-billed Cnemoscopus, Colombian Grebe, Junin Rail)
