@@ -10,5 +10,11 @@ deploy:
 processSpecies:
 	npm run processSpecies
 
-dev:
+dev:  processSpecies
 	npm run dev
+
+check_csv:
+	python3 check_csv.py
+
+add_new_species:
+	python3 add_new_species.py

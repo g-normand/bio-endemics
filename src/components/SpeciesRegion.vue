@@ -5,8 +5,10 @@
        <b-card v-if="region && region.name">
          <b-card-body>
            <h3>Your checklist for {{ region.name }} ({{nb_species_seen}} / {{ region_list.length }})</h3>
+           <p>{{ region.description }}<br />
            <b v-if="region.url">More information about the list  : <a :href="region.url" 
                 target="_blank">here</a></b>
+           </p>
            <!-- Species grid: 3 per row on phones, 4 per row otherwise -->
           <div class="species-grid" v-if="showTable == false">
             <div
@@ -21,8 +23,7 @@
               <div class="species-tile-img">
                 <img
                   :src="'https://birdalbum.com/img/t/' + lowerName(sp.english_name) + '.webp?v=db557466'"
-                  :alt="sp.english_name"
-                  loading="lazy"
+                  alt="No illustration in BirdAlbum"
                 >
                 <span v-if="sp.seen" class="seen-badge" title="Visto">
                   <b-icon icon="check-lg" />
@@ -98,6 +99,7 @@
         Please select a region.<br /><br />
         
         Illustrations: <a href="https://birdalbum.com/" target="_blank">Bird Album</a>  (<a href="https://github.com/alchaincyf/huashu-bird-sticker" target="_blank">ver github</a>), CC BY 4.0<br />
+        There are 5 illustrations missing (Lilacine Amazon, Maranon Antshrike, Black-billed Cnemoscopus, Colombian Grebe, Junin Rail)
         <br />
         <b-button v-b-modal.modal-upload size="sm" variant="outline-secondary">
           Upload again my data
@@ -133,7 +135,7 @@ export default {
     species_list_table() {
         this.region_list = this.species_list
           .filter((s) => s.region.includes(this.region.name));
-        this.region_list.map(sp => sp.seen = this.user_species.indexOf(sp.cornell_name) >= 0);
+        this.region_list.map(sp => sp.seen = this.user_species.indexOf(sp.scientific_name) >= 0);
         this.compute_nb_species_seen();
     },
     compute_nb_species_seen(){

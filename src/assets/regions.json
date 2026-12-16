@@ -2,66 +2,187 @@
     {
         "name": "Ecuador mainland endemics",
         "url":"https://ceroecuador.wordpress.com/endemismo/",
+        "description": "Birds endemics of mainland Ecuador",
+        "countries": ["Ecuador"]
+    }, 
+    {
+        "name": "Galápagos Islands",
+        "url":"https://ceroecuador.wordpress.com/endemismo/",
+        "description": "Birds endemics of the Galápagos islands",
         "countries": ["Ecuador"]
     },
     {
         "name": "Peru endemics",
         "url": "https://neotropicperu.com/endemic-birds-of-peru/",
+        "description": "Birds endemics of Peru",
         "countries": ["Peru"]
     },
     {
         "name": "Colombia endemics",
         "url": "https://birdsofcolombia.com/pages/endemic-birds",
+        "description": "Birds endemics of Colombia",
         "countries": ["Colombia"]
+    },
+    {
+        "name": "Caribbean Colombia and Venezuela",
+        "url":"https://web.archive.org/web/20210918210701/http://datazone.birdlife.org/eba/factsheet/35",
+        "description": "This EBA embraces the lowlands of northernmost Colombia and north-west and coastal northern Venezuela, and as such extends from Bolivar and Atlántico departments, around the base of the Santa Marta mountains (EBA 036) and through the Guajira peninsula, Maracaibo lowlands and north Venezuelan coastal plain (and the Paraguaná peninsula) to the Araya peninsula; it also includes La Tortuga, Margarita and associated islands. The boundary of the EBA coincides almost exactly with the southern limit of the south Caribbean dry zone inside which the annual rainfall is less than 1,000 mm (Sugden 1982). However, the EBA does extend slightly beyond the dry zone and includes the seasonally dry forest and woodlands of Norte de Santander and César departments in Colombia (Forero 1989).",
+        "countries": ["Colombia", "Venezuela"]
+    },
+    {
+        "name": "Santa Marta Mountains",
+        "url":"https://web.archive.org/web/20240326201728/http://datazone.birdlife.org/eba/factsheet/36",
+        "description": "The Sierra Nevada de Santa Marta is an isolated mountain massif in northernmost Colombia, close to the Venezuelan border and astride the Magdalena, César and Guajira department boundaries. This glaciated granitic massif, totally isolated from the adjacent Sierra de Perijá (EBA 038 in part), comprises the highest peaks in Colombia, rising directly from the shores of the Caribbean up to 5,800 m. ",
+        "countries": ["Colombia"]
+    },
+    {
+        "name": "Nechí lowlands",
+        "url":"https://web.archive.org/web/20240610120111/http://datazone.birdlife.org/eba/factsheet/37",
+        "description": "The Nechí lowlands embrace the moist forest region at the northern end of the Colombian Andes, and are centred on the Nechí, Cauca and Sinú rivers. The moist forest, and hence the EBA, lies in the region having 1,500-4,000 mm of rain per year, and runs in a band across the northern end of the West and Central Andes (just into the Cauca valley), including the Serranía de San Lucas, and down the western slope of the East Andes to c.5°N in the Magdalena valley (i.e. north-west Cundinamarca department).",
+        "countries": ["Colombia"]
+    },
+    {
+        "name": "Colombian East Andes",
+        "url":"https://web.archive.org/web/20210918193249/http://datazone.birdlife.org/eba/factsheet/38",
+        "description": "The East Andes run almost the length of Colombia, taking in the Sierra de Perijá which sits astride the border with Venezuela, the Páramo de Tamá which extends just into Venezuela where the East Andes abuts the Cordillera de Mérida (EBA 034; the two being separated by the Táchira depression, i.e. the Torbes and Quinimari valleys), and the main Andean chain to just north of Neiva near the head of the Magdalena valley. The head of the Magdalena valley and the southernmost end of the East Andes south of Neiva form part of the Colombian inter-Andean slopes (EBA 040).",
+        "countries": ["Colombia", "Venezuela"]
+    },
+    {
+        "name": "Orinoco-Negro white-sand forest",
+        "url":"https://web.archive.org/web/20210918210701/http://datazone.birdlife.org/eba/factsheet/39",
+        "description": "This EBA follows the course of the upper Orinoco (south of Puerto Ayacucho) and its tributaries such as the Ventuari (Amazonas state, southern Venezuela) and Vichada (Vichada department, eastern Colombia), and also the upper Río Negro watershed including the Casiquiare (in Amazonas department, Venezuela), the Guainía, Tomo and Vaupés (in Guainía, Guaviare and Vaupés departments, south-east Colombia), and the Cauaburi, Xie, Içana, Uaupés and Curicuriari (mostly west of Uaupés, in northern Amazonas state, Brazil).",
+        "countries": ["Brazil","Colombia", "Suriname", "Venezuela"]
+    },
+    {
+        "name": "Colombian inter-Andean slopes",
+        "url":"https://web.archive.org/web/20250121213211/https://datazone.birdlife.org/eba/factsheet/40",
+        "description": "Lying within the Andes of Colombia, this EBA embraces the slopes of the Patía, Cauca and Magdalena valleys. At the head of the Magdalena valley it extends on both slopes onto the southernmost end of the East Andes (south of EBA 038). It extends across the Central Andes at a low narrow point (between Manizales and Medellín at c.5°40¢) to the eastern slope of the Central Andes, thus embracing most of the western side of the Magdalena valley and Central Andean foothills. Although traditionally regarded as two separate centres of endemism (the Cauca and Magdalena centres), many of the restricted-range species occur in both valley systems, and they are thus considered here to comprise a single EBA.",
+        "countries": ["Colombia"]
+    },
+    {
+        "name": "Colombian inter-Andean valleys",
+        "url":"https://web.archive.org/web/20210918210701/http://datazone.birdlife.org/eba/factsheet/41",
+        "description": "Not added to the site",
+        "countries": []
     },
     {
         "name": "Chocó",
         "url":"https://web.archive.org/web/20250125115651/https://datazone.birdlife.org/eba/factsheet/42",
+        "description": "This EBA traverses the length of western Colombia and Ecuador, although the majority of the ranges of its restricted-range species terminate north of Guayaquil at c.2°S. The area comprises the Pacific slope of the Colombian West Andes, the Pacific slope of the Andes in Nariño department (southernmost Colombia), and south into Ecuador where it incorporates the westernmost volcanic peaks and Pacific slope of the Andes south to Cañar province",
         "countries": ["Colombia","Ecuador"]
     },
     {
-        "name": "Central Andean páramo",
-        "url":"https://web.archive.org/web/20240603191801/https://datazone.birdlife.org/eba/factsheet/77",
-        "countries": ["Colombia","Ecuador", "Peru"]
+        "name": "Galapagos",
+        "url":"https://web.archive.org/web/20210918210701/http://datazone.birdlife.org/eba/factsheet/43",
+        "description": "Not added to the site",
+        "countries": []
     },
     {
         "name": "Northern Central Andes",
         "url":"https://web.archive.org/web/20210918202303/http://datazone.birdlife.org/eba/factsheet/44",
+        "description": "This EBA embraces all the mountains above c.2,500 m throughout the Central Andean chain of Colombia and northern Ecuador, to south of the equator at around Ambato (c.1°30´S). In Colombia, the Central Andes has a main ridge-line at c.3,000 m with isolated peaks (and massifs) reaching greater altitudes throughout; consequently, the EBA is concentrated around a number of disjunct areas, namely Nevados del Huila, Ruiz and Tolima, Volcán Puracé, Nevados de Cumbal and Chiles. In Ecuador, the EBA extends south to include the Cotacachi and Cayambe mountains, the mountains either side of the central valley (and Quito) and south to Cotopaxi, terminating at the break in the mountains caused by the Napo and Pastaza rivers. The Southern Central Andes (EBA 046) lies adjacent to the south.",
         "countries": ["Colombia","Ecuador"]
     },
     {
         "name": "Ecuador-Peru East Andes",
         "url":"https://web.archive.org/web/20210918192457/http://datazone.birdlife.org/eba/factsheet/45",
+        "description": "This foothill and lower mountain slope EBA stretches the entire length of Ecuador, from southernmost Colombia in Nariño department, along the eastern slopes of the Andes in Ecuador, embracing the Cordilleras Cutucú and del Condor, south into Peru around Huancabamba, then discontinuously across the northern end of the Cordillera Colán and along the eastern slope of the northern Cordillera Oriental (in Amazonas, Loreto and San Martín departments). ",
         "countries": ["Colombia","Ecuador", "Peru"]
     },    
     {
         "name": "Upper Amazon-Napo lowlands",
         "url":"https://web.archive.org/web/20210918192457/http://datazone.birdlife.org/eba/factsheet/46",
+        "description": "The upper Amazon-Napo lowlands cover a vast area of eastern Ecuador (Napo and Pastaza states), northern Peru (Amazonas, Loreto and San Martín departments), westernmost Amazonas state of Brazil and the southern border area of Colombia. The area is centred on the lowland and foothill forests of the upper Putumayo river, the middle and upper Napo, the Marañón (including the Pastaza and Huallaga rivers), the Ucayali (and possibly the Javarí), and the Amazonas drainages, generally west of the confluence of the Putumayo and Amazonas, and primarily from the lowlands up to 600 m. The area is characterized by high rainfall (which is relatively constant year-round), complex topography and soils, and vast meandering river systems that create habitat mosaics. This ecosystem is extraordinarily diverse and comprises primary humid forest, some of which is seasonally inundated (várzea) forest, with other areas more characteristic of nutrient-poor white-sand forest.",
         "countries": ["Brazil","Colombia","Ecuador","Peru"]
     },
     {
         "name": "Tumbesian region",
         "url":"https://web.archive.org/web/20210918192457/http://datazone.birdlife.org/eba/factsheet/47",
+        "description": "This EBA lies in west Ecuador and north-west Peru, an area often called the Tumbesian centre (after Tumbes department of Peru). It primarily is centred on El Oro and Azuay provinces in south-west Ecuador, and Tumbes and Piura departments in north-west Peru, but it extends in patches northwards along the coast of Ecuador in Guayas, Los Ríos, Manabí and even Esmeraldas provinces, and runs southwards in Peru along the narrow coastal strip to northernmost Lima department (at c.11°S), where it adjoins the Peru-Chile Pacific slope (EBA 052). The Tumbesian region lies adjacent to a number of Andean EBAs, and the Tumbesian restricted-range species overlap with the Andean birds at some sites where the habitat is humid enough to support the latter; of the Andean EBAs, only the Peru-Chile Pacific slope (EBA 052) and the arid Marañón valley (EBA 048) are considered to share restricted-range species with the Tumbesian region.",
         "countries": ["Ecuador", "Peru"]
     },
     {
         "name": "Southern Central Andes",
         "url":"https://web.archive.org/web/20210918192457/http://datazone.birdlife.org/eba/factsheet/48",
+        "description":"The scattered montane cloud forests of southern Ecuador and northern Peru run from the Volcán Sangay area of Ecuador (c.2°S) to northern Ancash department in Peru (c.8°S), embracing the humid forest between c.1,500 and 3,500 m in the main Andean chain (especially on the eastern slope), but also including a few areas in the Eastern Andes of Ecuador and east of the Marañón valley in Peru. This EBA overlaps with a number of others, but is separated from them on vegetational and altitudinal criteria. ",
         "countries": ["Ecuador", "Peru"]
+    },
+    {
+        "name": "Marañón valley",
+        "url":"https://web.archive.org/web/20220815101559/http://datazone.birdlife.org/eba/factsheet/49",
+        "description": "The Marañón valley in north-west Peru (Cajamarca, Amazonas and La Libertad departments) is one of the most important biogeographic boundaries in the Andes, and is itself a discrete area of endemism. The EBA includes the Marañón river primarily from north-east Ancash/south-east La Libertad departments, north to the confluence of the Chinchipe and Utcubamba, the lower parts of these valleys (nearly into Ecuador in the case of the Chinchipe), and to the Chamaya",
+        "countries": ["Peru"]
     },
     {
         "name": "Andean ridge-top forests",
         "url":"https://web.archive.org/web/20210918192457/http://datazone.birdlife.org/eba/factsheet/50",
+        "description": "This poorly explored EBA includes various mountain ridge-tops: those of the Cordillera del Condor on the border of south-east Ecuador and northern Peru, and in northern Peru the isolated Cordillera de Colán, the northernmost end of the Cordillera Oriental, and the isolated mountains east of the Mayo river (on the San Martín–Loreto department boundary); the range of one endemic species extends the boundaries of the EBA east of the Cordillera del Condor into the middle Marañón valley in Peru’s northern Amazonas department.",
         "countries": ["Ecuador", "Peru"]
-    },    
+    },
     {
-        "name": "Galápagos Islands",
-        "url":"https://ceroecuador.wordpress.com/endemismo/",
-        "countries": ["Ecuador"]
+        "name": "North-east Peruvian cordilleras",
+        "url":"https://web.archive.org/web/20240709234341/https://datazone.birdlife.org/eba/factsheet/51",
+        "description": "This EBA comprises mainly the Cordillera Central which forms the easternmost chain of high Andean mountains in Peru. The EBA starts in the north at the isolated Cordillera de Colán, and runs the length of the Cordillera Central which is separated from the Cordillera Occidental by the Marañón valley; the Cordilleras Central and Occidental join just south of the Cordillera Carpish, and, although the EBA is centred on the Cordillera Central north of the 'Huallaga bend' in Huánuco (J. Fjeldså in litt. 1993), some of the restricted-range species occur south along the mountains east of Lago de Junín and south to Huancayo (c.12°S), the biogeographic division in the mountains at this point apparently being the Mantaro river. On the Cordillera de Colán, this EBA overlaps with the Andean ridge-top forests (EBA 047), although there is a general altitudinal and ecological separation of species.",
+        "countries": ["Peru"]
+    },
+    {
+        "name": "Peruvian high Andes",
+        "url":"https://web.archive.org/web/20240717090957/http://datazone.birdlife.org/eba/factsheet/52",
+        "description": "This EBA includes a large proportion of the high Andes in Peru from the border with Ecuador in the north to the Chilean and Bolivian border in the south. It includes the mountains west of the Marañón valley such as the Cordilleras Blanca and Negra, and the highlands around Lago de Junín. The area extends southwards from Junín in two separate forks, the first running along the continuous western side of the Andes (the Cordillera Occidental), the other on the eastern side of the Andes in Cuzco and Puno departments.",
+        "countries": ["Peru"]
+    },
+    {
+        "name": "Junín puna",
+        "url":"https://web.archive.org/web/20201022101037/http://datazone.birdlife.org/eba/factsheet/53",
+        "description": "The Junín puna EBA covers two discrete areas of central Peru. Although the puna zone of the Peruvian Andes extends throughout the central and southern parts of the country, the restricted-range species which define the extent of this EBA are apparently confined to the areas around Lago de Junín (in the Junín department) and central Huancavelica department (there are records of just one species outside this immediate area in adjacent Lima and Pasco departments).",
+        "countries": ["Peru"]
+    },
+    {
+        "name": "Peruvian East Andean foothills",
+        "url":"https://web.archive.org/web/20200713045107/http://datazone.birdlife.org/eba/factsheet/54",
+        "description": "This EBA extends along the lower eastern slopes of the East Andes in southern Peru. It covers three apparently disjunct areas: the eastern slope of the mountains in Huánuco, Pasco (including the isolated Cerros del Sira) and northern Junín departments, from the southern end of the Huallaga river south into Junín (including the Cordillera Yanachaga); the eastern slopes of the Cordillera Vilcabamba into the Urubamba valley in Cuzco department (this area extends northwards due to records of restricted-range species in the Apurímac valley); and the slopes of the Cordillera Carabaya in Cuzco (and just into Madre de Dios), and along the length of the Inambari river in Puno to near the Bolivian border. South-east of the Inambari, this EBA abuts the Lower Bolivian yungas (EBA 054) with which a number of species are shared, and at higher altitudes it is adjacent to the Upper Bolivian yungas (EBA 055) in the south, and the Peruvian high Andes (EBA 051) in the north",
+        "countries": ["Peru"]
+    },
+    {
+        "name": "South-east Peruvian lowlands",
+        "url":"https://web.archive.org/web/20230128123139/http://datazone.birdlife.org/eba/factsheet/55",
+        "description": "This large lowland EBA is centred on south-east Peru, primarily in Madre de Dios department, but extending into northernmost Puno, and across the Bolivian border into Pando and northern La Paz departments. Records of a number of the endemics extend the EBA into Acre and south-east Amazonas states of Brazil. As the birds that identify this EBA are primarily riverine or floodplain forest-dwellers, the boundaries are more precisely defined by the river drainages involved. Most of the birds occur within the Madre de Dios drainage, including the Manu, Inambari, Tambopata and Heath rivers; other records are from the Madidi, Tahuamanu and Ortho rivers in Bolivia, the Ucayali in Peru, the Madeira in Brazil, and the Purús in both Peru and Brazil.",
+        "countries": ["Peru", "Bolivia", "Brazil"]
+    },
+    {
+        "name": "Peru-Chile Pacific slope",
+        "url":"https://web.archive.org/web/20240303102305/https://datazone.birdlife.org/eba/factsheet/56",
+        "description": "This long EBA embraces the Pacific slope and coastal lowlands from northernmost Lima department (c.11°S), south through Ica, Arequipa, Moquegua and Tacna departments of Peru, and Tarapaca department of Chile. Within this range are included all the arid zones on the Pacific slope (tropical to temperate), and some of the larger arid inter-montane valleys, from sea-level to c.4,000 m, the higher-altitude areas being mostly in the south of the EBA.",
+        "countries": ["Peru", "Chile"]
+    },
+    {
+        "name": "Bolivian and Peruvian upper yungas",
+        "url":"https://web.archive.org/web/20230128125957/http://datazone.birdlife.org/eba/factsheet/57",
+        "description": "The humid forests of the eastern slope of the Andes of south-east Peru, Bolivia and Argentina are known collectively as the yungas. This EBA embraces the higher-altitude yungas (largely 1,800-3,700 m) on the northern slope of the Cordillera Central (a side branch of the main Andean range) from Cuzco and Puno departments of south-east Peru to La Paz, Cochabamba and extreme western Santa Cruz departments of central Bolivia. Also included are the parallel cordilleras of Vilcabamba, Vilcanota and Carabaya in south-east Peru which branch off northwards from the main Andean chain.",
+        "countries": ["Peru", "Bolivia"]
+    },
+    {
+        "name": "Bolivian and Peruvian lower yungas",
+        "url":"https://web.archive.org/web/20230128141959/http://datazone.birdlife.org/eba/factsheet/58",
+        "description": "This EBA runs from extreme south-east Peru north and east of the Inambari river and south-eastwards along the eastern Andean slope of west-central Bolivia in the departments of La Paz and Cochabamba and extreme western Santa Cruz. The southern part of the EBA ends on the northern slope of the Cordillera Central of Bolivia, which branches out westwards from the main Andean range. The EBA is primarily in the upper tropical and middle montane zone of the East Andean slope from 450 to 2,000 m (and occasionally as high as 2,600 m). The topography of the East Andes in this EBA is complex, there being numerous outlying ridges from the main Andean chain.",
+        "countries": ["Peru", "Bolivia"]
+    },
+    {
+        "name": "Bolivian and Argentine high Andes",
+        "url":"https://web.archive.org/web/20230128132928/http://datazone.birdlife.org/eba/factsheet/59",
+        "description": "The area forming this EBA is the high Andes of south-east Peru through to northern Argentina, together with the region's arid intermontane valleys which lie mainly in Bolivia. North to south, the EBA runs from Aricoma in the Cordillera de Carabay in Puno department of extreme south-east Peru, through Bolivia along the eastern side of the Andes east of Lake Titicaca, and along the Cordilleras Real and Cochabamba of the main Cordillera Oriental, then south along the Andes in northern Argentina through Jujuy, Tucumán, Salta, Catamarca, La Rioja, San Juan and Mendoza provinces",
+        "countries": ["Peru", "Bolivia", "Argentina"]
+    },
+    {
+        "name": "Central Andean páramo",
+        "url":"https://web.archive.org/web/20240603191801/https://datazone.birdlife.org/eba/factsheet/77",
+        "description": "The Central Andean páramo EBA includes all the mountains higher than c.2,000 m throughout the central Andean chain of Colombia, Ecuador and extreme northern Peru. In Colombia, the Central Andes have a main ridge-line at c.3,000 m with isolated peaks and massifs reaching greater elevations throughout the range. The EBA is split into a number of disjunct areas, namely Nevados del Ruiz, Quindío, Tolima, Huila, Cumbal and Chiles, and Volcán Puracé. In Ecuador, the volcanic mountains average continuously higher than in Colombia, and the Central Andean páramo, which follows the main eastern ridge of mountains, is also more continuous, becoming disjunct again in southern Ecuador and just across the border in northernmost Peru. In northern Peru, the EBA terminates at Cerro Chinguela in the upper Huancabamba drainage in Piura department. The Central Andean páramo is at higher altitudes and embraces habitats different from those of the Central Andes humid cloud forest (EBAs 042 and 046).",
+        "countries": ["Colombia","Ecuador", "Peru"]
     },
     {
         "name": "Ecuador semi-endemics",
         "url":"https://ceroecuador.wordpress.com/endemismo/",
+        "description": "The semi-endemics list is only for the species where endemismo is 'X' (mayoría de rango global solo Ecu)",
         "countries": ["Ecuador"]
     }    
 ]

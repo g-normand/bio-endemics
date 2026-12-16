@@ -44,16 +44,16 @@ export default {
   data() {
     return {
 	    showMyPg: false,
-      userData : new UserData(),
+      userBirdList : new UserData(),
       pgbar_width: '0%',
       hasData: false,
     }
   },
   methods: {
     setUserData(data, userName) {
-      this.userData = new UserData(data, userName);
+      this.userBirdList = new UserData(data, userName);
       this.hasData = true;
-      eventBus.$emit("userdata-changed", this.userData);
+      eventBus.$emit("userdata-changed", this.userBirdList);
     },
     async saveData(data, userName) {
       try {
@@ -66,8 +66,8 @@ export default {
     async forgetData() {
       try { await del(STORAGE_KEY); } catch (e) { console.warn(e); }
       this.hasData = false;
-      this.userData = new UserData();
-      eventBus.$emit("userdata-changed", this.userData);
+      this.userBirdList = new UserData();
+      eventBus.$emit("userdata-changed", this.userBirdList);
     },
     uploadFile(event) {
         let file = event.target.files[0];
@@ -95,16 +95,15 @@ export default {
     processFile( file, size ){
       var percent = 0;
       var progress = 0;
-      const data = [];
+      const birdList = [];
 	    this.showMyPg = true;
       const pgbar = this.$refs.pgbar;
       
       this.$papa.parse(file, {
         header:true,
         step: function(row,handler) {
-          if ( row.data['Common Name'] != undefined  && row.data['Common Name'].indexOf('hybrid')<0 && row.data['Common Name'].indexOf('/')<0 && row.data['Common Name'].indexOf('sp.')<0 ){
-            row.data['Common Name'] = row.data['Common Name'].replace(/ *\([^)]*\) */g, "");
-            data.push(row.data);
+          if ( row.data['Scientific Name'] != undefined  && row.data['Scientific Name'].indexOf('hybrid')<0 && row.data['Scientific Name'].indexOf('/')<0 && row.data['Scientific Name'].indexOf('sp.')<0 ){
+            birdList.push(row.data);
           }
           progress = progress + Object.values(row.data).join(',').length;
 
@@ -119,21 +118,9 @@ export default {
           setTimeout(function(){handler.resume()},0)
         },
         complete: () => {
-
-          const headers = { "X-eBirdApiToken" : "vcs68p4j67pt" };
-          fetch(
-            'https://api.ebird.org/v2/product/checklist/view/' + 
-              data[0]['Submission ID'], {headers}
-          )
-            .then((response) => response.json())
-            .then(async (json) => {
-              const userName = json['userDisplayName'];
-              await this.saveData(data, userName);   // keep it in the browser for next time
-              this.setUserData(data, userName);
-            });
 	        this.showMyPg = false;
           this.$bvModal.hide('modal-upload');
-
+          alert('Data loaded!');
         },
     });
     },
